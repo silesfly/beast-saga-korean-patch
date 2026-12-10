@@ -1,0 +1,279 @@
+"""Build a new release package from the previous release ZIP.
+
+Only the manifest entries of files changed by a game update are replaced; every
+other entry, payload, installer script and tool is carried over unchanged.
+
+Example:
+  python tools/build_package.py \
+    --previous-zip Beast-Saga-Korean-Patch.zip \
+    --previous-sha256 98ebfedd... \
+    --merge-report merge_report.json \
+    --new-clean-dir new_clean --new-patched-dir new_patched --payload-dir newpayload \
+    --version v1.16-20261128 --game-version 1.16 --game-build 26994564 \
+    --update-date 2026-11-28 --readme package/읽어주세요.txt --out-dir dist
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import hashlib
+import json
+import shutil
+import sys
+import zipfile
+from pathlib import Path, PurePosixPath
+
+DATA = ".korean_patch_data"
+
+
+class BuildError(RuntimeError):
+    pass
+
+
+def sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as fh:
+        for chunk in iter(lambda: fh.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def safe_extract(zip_path: Path, dest: Path) -> None:
+    dest.mkdir(parents=True)
+    root = dest.resolve()
+    with zipfile.ZipFile(zip_path) as zf:
+        for info in zf.infolist():
+            name = PurePosixPath(info.filename.replace("\\", "/"))
+            if name.is_absolute() or ".." in name.parts:
+                raise BuildError(f"unsafe path in previous ZIP: {info.filename}")
+            target = (dest / Path(*name.parts)).resolve()
+            if root not in target.parents and target != root:
+                raise BuildError(f"unsafe path in previous ZIP: {info.filename}")
+            if info.is_dir():
+                target.mkdir(parents=True, exist_ok=True)
+                continue
+            target.parent.mkdir(parents=True, exist_ok=True)
+            with zf.open(info) as src, target.open("wb") as dst:
+                shutil.copyfileobj(src, dst)
+
+
+def find_package_root(stage: Path) -> Path:
+    hits = [p.parent.parent for p in stage.rglob(f"{DATA}/manifest.json")]
+    if len(hits) != 1:
+        raise BuildError(f"expected one package root, found {hits}")
+    return hits[0]
+
+
+def payload_index(manifest: dict) -> dict[str, list[str]]:
+    """payload_path -> list of file paths whose steps reference it."""
+    refs: dict[str, list[str]] = {}
+    for f in manifest["files"]:
+        for v in f["source_variants"]:
+            for s in v["steps"]:
+                if s.get("payload_path"):
+                    refs.setdefault(s["payload_path"], []).append(f["path"])
+    return refs
+
+
+def unique_payload_bytes(manifest: dict) -> int:
+    sizes = {}
+    for f in manifest["files"]:
+        for v in f["source_variants"]:
+            for s in v["steps"]:
+                if s.get("payload_path"):
+                    sizes[s["payload_path"]] = int(s["payload_size"])
+    return sum(sizes.values())
+
+
+def validate_package(root: Path, manifest: dict) -> None:
+    data = root / DATA
+    if len(manifest["files"]) != manifest["file_count"]:
+        raise BuildError("file_count mismatch")
+    if sha256_file(data / manifest["decoder_file"]) != manifest["decoder_sha256"]:
+        raise BuildError("decoder hash mismatch")
+    mig = manifest["save_migration"]
+    for name, digest in ((mig["helper"], mig["helper_sha256"]), (mig["actor_map"], mig["actor_map_sha256"]),
+                         (mig["display_map"], mig["display_map_sha256"])):
+        if sha256_file(data / name) != digest:
+            raise BuildError(f"save migration file hash mismatch: {name}")
+    seen = {}
+    for f in manifest["files"]:
+        if f["target_sha256"] not in f["accepted_patched_sha256"]:
+            raise BuildError(f"target not accepted: {f['path']}")
+        for v in f["source_variants"]:
+            if not v["steps"] or v["steps"][-1]["expected_sha256"] != f["target_sha256"]:
+                raise BuildError(f"variant does not end at target: {f['path']} {v['label']}")
+            for s in v["steps"]:
+                p = s.get("payload_path")
+                if p and p not in seen:
+                    fp = data / p
+                    if not fp.is_file() or fp.stat().st_size != int(s["payload_size"]) or sha256_file(fp) != s["payload_sha256"]:
+                        raise BuildError(f"payload missing or corrupt: {p}")
+                    seen[p] = True
+    on_disk = {f"payload/{p.name}" for p in (data / "payload").iterdir()}
+    extra = on_disk - set(seen)
+    if extra:
+        raise BuildError(f"unreferenced payload files: {sorted(extra)[:5]}")
+    if manifest["payload_bytes"] != unique_payload_bytes(manifest):
+        raise BuildError("payload_bytes mismatch")
+
+
+def write_zip(root: Path, zip_path: Path, top: str) -> None:
+    files = sorted(p for p in root.rglob("*") if p.is_file())
+    tmp = zip_path.with_suffix(".zip.tmp")
+    with zipfile.ZipFile(tmp, "w", allowZip64=True) as zf:
+        for p in files:
+            rel = p.relative_to(root).as_posix()
+            info = zipfile.ZipInfo(f"{top}/{rel}", date_time=(2026, 12, 10, 0, 0, 0))
+            info.external_attr = 0o644 << 16
+            if p.suffix == ".vcdiff":
+                info.compress_type = zipfile.ZIP_STORED
+            else:
+                info.compress_type = zipfile.ZIP_DEFLATED
+            with p.open("rb") as src, zf.open(info, "w", force_zip64=True) as dst:
+                shutil.copyfileobj(src, dst, 1 << 20)
+    with zipfile.ZipFile(tmp) as zf:
+        bad = zf.testzip()
+        if bad:
+            raise BuildError(f"ZIP CRC check failed: {bad}")
+    tmp.replace(zip_path)
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--previous-zip", type=Path, required=True)
+    ap.add_argument("--previous-sha256", required=True)
+    ap.add_argument("--merge-report", type=Path, required=True)
+    ap.add_argument("--new-clean-dir", type=Path, required=True)
+    ap.add_argument("--new-patched-dir", type=Path, required=True)
+    ap.add_argument("--payload-dir", type=Path, required=True)
+    ap.add_argument("--data-subdir", default="BeastSaga_Data")
+    ap.add_argument("--version", required=True)
+    ap.add_argument("--game-version", required=True)
+    ap.add_argument("--game-build", required=True)
+    ap.add_argument("--update-date", required=True)
+    ap.add_argument("--readme", type=Path, required=True)
+    ap.add_argument("--out-dir", type=Path, required=True)
+    args = ap.parse_args(argv)
+
+    if sha256_file(args.previous_zip) != args.previous_sha256:
+        raise BuildError("previous ZIP hash mismatch")
+    report = json.loads(args.merge_report.read_text(encoding="utf-8"))
+    stage = args.out_dir / f"stage-{args.version}"
+    if stage.exists():
+        raise BuildError(f"stage directory already exists: {stage}")
+    safe_extract(args.previous_zip, stage)
+    root = find_package_root(stage)
+    data = root / DATA
+    manifest = json.loads((data / "manifest.json").read_text(encoding="utf-8"))
+    validate_package(root, manifest)  # the previous package must be self-consistent first
+
+    refs = payload_index(manifest)
+    by_path = {f["path"]: f for f in manifest["files"]}
+    label = f"Steam-{args.update_date.replace('-', '')}-clean (game {args.game_version}, build {args.game_build})"
+    replaced = []
+    size_delta = 0
+    removed_payloads = set()
+    for name, info in report.items():
+        rel = f"{args.data_subdir}/{name}"
+        entry = by_path.get(rel)
+        if entry is None:
+            raise BuildError(f"{rel} is not a patch target in the previous manifest")
+        clean = args.new_clean_dir / name
+        patched = args.new_patched_dir / name
+        if sha256_file(clean) != info["theirs_sha256"] or sha256_file(patched) != info["output_sha256"]:
+            raise BuildError(f"{name}: inputs do not match the merge report")
+        # Payload files are named by their SHA-256; payload_map.json maps file -> payload.
+        pmap = json.loads((args.payload_dir / "payload_map.json").read_text(encoding="utf-8"))
+        payload = args.payload_dir / pmap[name]
+        if not payload.is_file():
+            raise BuildError(f"payload for {name} not found")
+        psha = sha256_file(payload)
+        if payload.name != f"{psha}.vcdiff":
+            raise BuildError(f"payload name is not its SHA-256: {payload.name}")
+        for v in entry["source_variants"]:
+            for s in v["steps"]:
+                p = s.get("payload_path")
+                if p:
+                    removed_payloads.add(p)
+        old_target = entry["target_sha256"]
+        old_size = int(entry["target_size"])
+        entry.update({
+            "target_sha256": info["output_sha256"],
+            "target_size": info["output_size"],
+            "source_variants": [{
+                "label": label,
+                "source_sha256": info["theirs_sha256"],
+                "source_size": clean.stat().st_size,
+                "steps": [{
+                    "op": "xdelta",
+                    "expected_sha256": info["output_sha256"],
+                    "expected_size": info["output_size"],
+                    "payload_path": f"payload/{payload.name}",
+                    "payload_sha256": psha,
+                    "payload_size": payload.stat().st_size,
+                }],
+            }],
+            "semantic_source_sha256": info["theirs_sha256"],
+            "previous_target_sha256": old_target,
+            "accepted_patched_sha256": [info["output_sha256"]],
+        })
+        shutil.copyfile(payload, data / "payload" / payload.name)
+        replaced.append((rel, old_target, info["output_sha256"]))
+        size_delta += info["output_size"] - old_size
+
+    still_used = set(payload_index(manifest))
+    for p in sorted(removed_payloads - still_used):
+        (data / p).unlink()
+
+    manifest["target_bytes"] = int(manifest["target_bytes"]) + size_delta
+    manifest["package_name"] = "Beast Saga(영수강호) 한국어 패치"
+    manifest["package_version"] = args.version
+    manifest["generated_at"] = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).isoformat(timespec="seconds")
+    manifest["build_date"] = dt.date.today().isoformat()
+    manifest["game_version"] = args.game_version
+    manifest["game_build_id"] = args.game_build
+    manifest["upgrade_compatibility"] = (
+        f"Files changed by the {args.update_date} game update accept only the new Steam original; "
+        "all other entries keep every previously accepted source hash")
+    manifest["base_package"] = {
+        "name": "Beast Saga 한국어 패치 v0.98(임시)",
+        "author": "jjpatch12",
+        "source": "https://github.com/jjpatch12/beast-saga-korean-patch",
+        "zip_sha256": args.previous_sha256,
+    }
+    manifest["payload_bytes"] = unique_payload_bytes(manifest)
+    (data / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    cmd = root / "한국어패치_설치.cmd"
+    text = cmd.read_bytes().decode("ascii")
+    eol = "\r\n" if "\r\n" in text else "\n"
+    lines = text.split(eol)
+    if len(lines) < 3 or not lines[2].startswith("title "):
+        raise BuildError("unexpected CMD layout")
+    lines[2] = f"title Beast Saga Korean Patch {args.version}"
+    cmd.write_bytes(eol.join(lines).encode("ascii"))
+    readme_text = args.readme.read_text(encoding="utf-8").replace("\r\n", "\n").replace("\n", "\r\n")
+    (root / "읽어주세요.txt").write_bytes(readme_text.encode("utf-8"))
+
+    validate_package(root, manifest)
+    zip_name = f"Beast-Saga-Korean-Patch-{args.version}.zip"
+    zip_path = args.out_dir / zip_name
+    write_zip(root, zip_path, f"Beast-Saga-Korean-Patch-{args.version}")
+    digest = sha256_file(zip_path)
+    (args.out_dir / f"{zip_name}.sha256").write_text(f"{digest}  {zip_name}\n", encoding="ascii")
+    summary = {
+        "zip": str(zip_path), "zip_sha256": digest, "zip_size": zip_path.stat().st_size,
+        "replaced": replaced, "removed_payloads": len(removed_payloads - still_used),
+        "payload_bytes": manifest["payload_bytes"], "file_count": manifest["file_count"],
+    }
+    print(json.dumps(summary, ensure_ascii=False, indent=2))
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except BuildError as exc:
+        print(f"BUILD FAILED: {exc}", file=sys.stderr)
+        sys.exit(2)

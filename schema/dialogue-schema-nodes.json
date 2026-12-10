@@ -1,0 +1,2072 @@
+[
+  {
+    "m_Level": 0,
+    "m_Type": "DialogueDatabase",
+    "m_Name": "Base",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 1,
+    "m_Type": "PPtr<GameObject>",
+    "m_Name": "m_GameObject",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "int",
+    "m_Name": "m_FileID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "SInt64",
+    "m_Name": "m_PathID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 1,
+    "m_Type": "UInt8",
+    "m_Name": "m_Enabled",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 1,
+    "m_Type": "PPtr<MonoScript>",
+    "m_Name": "m_Script",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "int",
+    "m_Name": "m_FileID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "SInt64",
+    "m_Name": "m_PathID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 1,
+    "m_Type": "string",
+    "m_Name": "m_Name",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 1,
+    "m_Type": "string",
+    "m_Name": "version",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 1,
+    "m_Type": "string",
+    "m_Name": "author",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 1,
+    "m_Type": "string",
+    "m_Name": "description",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 1,
+    "m_Type": "string",
+    "m_Name": "globalUserScript",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 1,
+    "m_Type": "EmphasisSetting",
+    "m_Name": "emphasisSettings",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "EmphasisSetting",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "Color",
+    "m_Name": "color",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "float",
+    "m_Name": "r",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "float",
+    "m_Name": "g",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "float",
+    "m_Name": "b",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "float",
+    "m_Name": "a",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "UInt8",
+    "m_Name": "bold",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "UInt8",
+    "m_Name": "italic",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "UInt8",
+    "m_Name": "underline",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 1,
+    "m_Type": "int",
+    "m_Name": "baseID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 1,
+    "m_Type": "Actor",
+    "m_Name": "actors",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "Actor",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "int",
+    "m_Name": "id",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "Field",
+    "m_Name": "fields",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "Field",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "title",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "value",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "int",
+    "m_Name": "type",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "typeString",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "PPtr<$Texture2D>",
+    "m_Name": "portrait",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "int",
+    "m_Name": "m_FileID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "SInt64",
+    "m_Name": "m_PathID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "PPtr<$Sprite>",
+    "m_Name": "spritePortrait",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "int",
+    "m_Name": "m_FileID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "SInt64",
+    "m_Name": "m_PathID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "vector",
+    "m_Name": "alternatePortraits",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "PPtr<$Texture2D>",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "int",
+    "m_Name": "m_FileID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "SInt64",
+    "m_Name": "m_PathID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "vector",
+    "m_Name": "spritePortraits",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "PPtr<$Sprite>",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "int",
+    "m_Name": "m_FileID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "SInt64",
+    "m_Name": "m_PathID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 1,
+    "m_Type": "Item",
+    "m_Name": "items",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "Item",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "int",
+    "m_Name": "id",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "Field",
+    "m_Name": "fields",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "Field",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "title",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "value",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "int",
+    "m_Name": "type",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "typeString",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 1,
+    "m_Type": "Location",
+    "m_Name": "locations",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "Location",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "int",
+    "m_Name": "id",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "Field",
+    "m_Name": "fields",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "Field",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "title",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "value",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "int",
+    "m_Name": "type",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "typeString",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 1,
+    "m_Type": "Variable",
+    "m_Name": "variables",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "Variable",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "int",
+    "m_Name": "id",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "Field",
+    "m_Name": "fields",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "Field",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "title",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "value",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "int",
+    "m_Name": "type",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "typeString",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 1,
+    "m_Type": "Conversation",
+    "m_Name": "conversations",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "Conversation",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "int",
+    "m_Name": "id",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "Field",
+    "m_Name": "fields",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "Field",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "title",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "value",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "int",
+    "m_Name": "type",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "typeString",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "ConversationOverrideDisplaySettings",
+    "m_Name": "overrideSettings",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "UInt8",
+    "m_Name": "useOverrides",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "UInt8",
+    "m_Name": "overrideSubtitleSettings",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "UInt8",
+    "m_Name": "showNPCSubtitlesDuringLine",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "UInt8",
+    "m_Name": "showNPCSubtitlesWithResponses",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "UInt8",
+    "m_Name": "showPCSubtitlesDuringLine",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "UInt8",
+    "m_Name": "skipPCSubtitleAfterResponseMenu",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "float",
+    "m_Name": "subtitleCharsPerSecond",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "float",
+    "m_Name": "minSubtitleSeconds",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "int",
+    "m_Name": "continueButton",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "UInt8",
+    "m_Name": "overrideSequenceSettings",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "string",
+    "m_Name": "defaultSequence",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "string",
+    "m_Name": "defaultPlayerSequence",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "string",
+    "m_Name": "defaultResponseMenuSequence",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "UInt8",
+    "m_Name": "overrideInputSettings",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "UInt8",
+    "m_Name": "alwaysForceResponseMenu",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "UInt8",
+    "m_Name": "includeInvalidEntries",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "float",
+    "m_Name": "responseTimeout",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "InputTrigger",
+    "m_Name": "cancelSubtitle",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "int",
+    "m_Name": "key",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "string",
+    "m_Name": "buttonName",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "InputTrigger",
+    "m_Name": "cancelConversation",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "int",
+    "m_Name": "key",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "string",
+    "m_Name": "buttonName",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "string",
+    "m_Name": "nodeColor",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "DialogueEntry",
+    "m_Name": "dialogueEntries",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "DialogueEntry",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "int",
+    "m_Name": "id",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "Field",
+    "m_Name": "fields",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "Field",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 10,
+    "m_Type": "string",
+    "m_Name": "title",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 11,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 12,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 12,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 10,
+    "m_Type": "string",
+    "m_Name": "value",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 11,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 12,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 12,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 10,
+    "m_Type": "int",
+    "m_Name": "type",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 10,
+    "m_Type": "string",
+    "m_Name": "typeString",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 11,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 12,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 12,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "int",
+    "m_Name": "conversationID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "UInt8",
+    "m_Name": "isRoot",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "UInt8",
+    "m_Name": "isGroup",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "UInt8",
+    "m_Name": "continueButton",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "nodeColor",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "UInt8",
+    "m_Name": "delaySimStatus",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "falseConditionAction",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "int",
+    "m_Name": "conditionPriority",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "Link",
+    "m_Name": "outgoingLinks",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "Link",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 10,
+    "m_Type": "int",
+    "m_Name": "originConversationID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 10,
+    "m_Type": "int",
+    "m_Name": "originDialogueID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 10,
+    "m_Type": "int",
+    "m_Name": "destinationConversationID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 10,
+    "m_Type": "int",
+    "m_Name": "destinationDialogueID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 10,
+    "m_Type": "UInt8",
+    "m_Name": "isConnector",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 10,
+    "m_Type": "int",
+    "m_Name": "priority",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "conditionsString",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "userScript",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "UnityEvent",
+    "m_Name": "onExecute",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "PersistentCallGroup",
+    "m_Name": "m_PersistentCalls",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "PersistentCall",
+    "m_Name": "m_Calls",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 10,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 11,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 11,
+    "m_Type": "PersistentCall",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 12,
+    "m_Type": "PPtr<$Object>",
+    "m_Name": "m_Target",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 13,
+    "m_Type": "int",
+    "m_Name": "m_FileID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 13,
+    "m_Type": "SInt64",
+    "m_Name": "m_PathID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 12,
+    "m_Type": "string",
+    "m_Name": "m_TargetAssemblyTypeName",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 13,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 14,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 14,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 12,
+    "m_Type": "string",
+    "m_Name": "m_MethodName",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 13,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 14,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 14,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 12,
+    "m_Type": "int",
+    "m_Name": "m_Mode",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 12,
+    "m_Type": "ArgumentCache",
+    "m_Name": "m_Arguments",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 13,
+    "m_Type": "PPtr<$Object>",
+    "m_Name": "m_ObjectArgument",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 14,
+    "m_Type": "int",
+    "m_Name": "m_FileID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 14,
+    "m_Type": "SInt64",
+    "m_Name": "m_PathID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 13,
+    "m_Type": "string",
+    "m_Name": "m_ObjectArgumentAssemblyTypeName",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 14,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 15,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 15,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 13,
+    "m_Type": "int",
+    "m_Name": "m_IntArgument",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 13,
+    "m_Type": "float",
+    "m_Name": "m_FloatArgument",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 13,
+    "m_Type": "string",
+    "m_Name": "m_StringArgument",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 14,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 15,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 15,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 13,
+    "m_Type": "UInt8",
+    "m_Name": "m_BoolArgument",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 12,
+    "m_Type": "int",
+    "m_Name": "m_CallState",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "Rect",
+    "m_Name": "canvasRect",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "float",
+    "m_Name": "x",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "float",
+    "m_Name": "y",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "float",
+    "m_Name": "width",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "float",
+    "m_Name": "height",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "EntryGroup",
+    "m_Name": "entryGroups",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 6,
+    "m_Type": "EntryGroup",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "string",
+    "m_Name": "name",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 9,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "Rect",
+    "m_Name": "rect",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "float",
+    "m_Name": "x",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "float",
+    "m_Name": "y",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "float",
+    "m_Name": "width",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "float",
+    "m_Name": "height",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 7,
+    "m_Type": "Color",
+    "m_Name": "color",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "float",
+    "m_Name": "r",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "float",
+    "m_Name": "g",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "float",
+    "m_Name": "b",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 8,
+    "m_Type": "float",
+    "m_Name": "a",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "Vector2",
+    "m_Name": "canvasScrollPosition",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "float",
+    "m_Name": "x",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 5,
+    "m_Type": "float",
+    "m_Name": "y",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 4,
+    "m_Type": "float",
+    "m_Name": "canvasZoom",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 1,
+    "m_Type": "SyncInfo",
+    "m_Name": "syncInfo",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "UInt8",
+    "m_Name": "syncActors",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "UInt8",
+    "m_Name": "syncItems",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "UInt8",
+    "m_Name": "syncLocations",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "UInt8",
+    "m_Name": "syncVariables",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "PPtr<$DialogueDatabase>",
+    "m_Name": "syncActorsDatabase",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "int",
+    "m_Name": "m_FileID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "SInt64",
+    "m_Name": "m_PathID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "PPtr<$DialogueDatabase>",
+    "m_Name": "syncItemsDatabase",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "int",
+    "m_Name": "m_FileID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "SInt64",
+    "m_Name": "m_PathID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "PPtr<$DialogueDatabase>",
+    "m_Name": "syncLocationsDatabase",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "int",
+    "m_Name": "m_FileID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "SInt64",
+    "m_Name": "m_PathID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "PPtr<$DialogueDatabase>",
+    "m_Name": "syncVariablesDatabase",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "int",
+    "m_Name": "m_FileID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "SInt64",
+    "m_Name": "m_PathID",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 1,
+    "m_Type": "string",
+    "m_Name": "templateJson",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 2,
+    "m_Type": "Array",
+    "m_Name": "Array",
+    "m_MetaFlag": 16384
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "int",
+    "m_Name": "size",
+    "m_MetaFlag": 0
+  },
+  {
+    "m_Level": 3,
+    "m_Type": "char",
+    "m_Name": "data",
+    "m_MetaFlag": 0
+  }
+]

@@ -3,3 +3,8 @@
 BeastSaga_Data/
 *.exe
 ._KoreanPatch_Backup/
+__pycache__/
+*.pyc
+.venv/
+work/
+dist/
