@@ -10,7 +10,7 @@ Example:
     --merge-report merge_report.json \
     --new-clean-dir new_clean --new-patched-dir new_patched --payload-dir newpayload \
     --version v1.16-20261128 --game-version 1.16 --game-build 26994564 \
-    --update-date 2026-11-28 --readme package/읽어주세요.txt --out-dir dist
+    --update-date 2026-11-28 --readme package/읽어주세요.txt --out-dir dist --xdelta /usr/bin/xdelta3
 """
 from __future__ import annotations
 
@@ -19,7 +19,9 @@ import datetime as dt
 import hashlib
 import json
 import shutil
+import subprocess
 import sys
+import tempfile
 import zipfile
 from pathlib import Path, PurePosixPath
 
@@ -154,6 +156,7 @@ def main(argv=None) -> int:
     ap.add_argument("--update-date", required=True)
     ap.add_argument("--readme", type=Path, required=True)
     ap.add_argument("--out-dir", type=Path, required=True)
+    ap.add_argument("--xdelta", type=Path, required=True, help="xdelta3 binary used to verify payloads")
     args = ap.parse_args(argv)
 
     if sha256_file(args.previous_zip) != args.previous_sha256:
@@ -191,6 +194,16 @@ def main(argv=None) -> int:
         psha = sha256_file(payload)
         if payload.name != f"{psha}.vcdiff":
             raise BuildError(f"payload name is not its SHA-256: {payload.name}")
+        with tempfile.TemporaryDirectory(prefix="bs-decode-") as tmpdir:
+            decoded = Path(tmpdir) / name
+            subprocess.run([str(args.xdelta), "-d", "-s", str(clean), str(payload), str(decoded)],
+                           check=True, stdin=subprocess.DEVNULL)
+            if sha256_file(decoded) != info["output_sha256"]:
+                raise BuildError(f"{name}: payload does not decode to the merged output")
+        dependents = [f["path"] for f in manifest["files"] for v in f["source_variants"]
+                      for s in v["steps"] if s.get("op") == "dependency-xdelta" and s.get("dependency") == rel]
+        if dependents:
+            raise BuildError(f"{rel} is a dependency of {dependents}; rebuild those entries too")
         for v in entry["source_variants"]:
             for s in v["steps"]:
                 p = s.get("payload_path")
@@ -214,7 +227,7 @@ def main(argv=None) -> int:
                     "payload_size": payload.stat().st_size,
                 }],
             }],
-            "semantic_source_sha256": info["theirs_sha256"],
+            "semantic_source_sha256": info["output_sha256"],
             "previous_target_sha256": old_target,
             "accepted_patched_sha256": [info["output_sha256"]],
         })

@@ -115,9 +115,11 @@ class DialogueMerger:
             self.conv_id = prev
             return out
         if isinstance(b, list) and isinstance(o, list) and isinstance(t, list):
-            if len(b) == len(o) == len(t):
+            keyed = all(isinstance(x, dict) and "id" in x for x in b + o + t)
+            same_ids = keyed and [x["id"] for x in b] == [x["id"] for x in o] == [x["id"] for x in t]
+            if len(b) == len(o) == len(t) and (not keyed or same_ids):
                 return [self.merge(b[i], o[i], t[i], f"{path}[{i}]") for i in range(len(b))]
-            if all(isinstance(x, dict) and "id" in x for x in b + o + t):
+            if keyed:
                 return self.merge_keyed(b, o, t, path)
         raise MergeError(f"{self.db}: unresolvable conflict at {path}")
 
