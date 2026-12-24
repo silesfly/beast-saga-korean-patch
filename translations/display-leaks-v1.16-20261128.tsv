@@ -1,0 +1,440 @@
+# 영수강호 한패 화면 표시 문자열 수정 자료 (v1.16-20261128)
+# 형식(탭 구분 6열): kind, asset, path_id, key, source, korean
+# source 칸은 공개판 v1.16-20261128 자산의 현재 값이다. 순정 원문은 아래 주석에 적는다.
+# 값 안의 개행은 \n, 탭은 \t, 역슬래시는 \\ 로 적는다.
+#
+# Text/XML 값만 바꾼다. 데이터셋 내부 이름(BookContentDataSet m_Name 등)은 손대지 않는다:
+# 아이템이 책을 PPtr로 참조하고 이름 조회가 걸려 있어 바꾸면 화면 이득 없이 조회만 깨진다
+# (2026-12-23 리드 판정, scope/plan.md G2 정정).
+# text-font 1건은 pid 9418 '빠른 대화' Text의 m_Font (3/10102) -> (0/745).
+kind	asset	path_id	key	source	korean
+xml:languageEN	resources.assets	264	nkhwuotti7812-n0_i781	没有选中的颜色和大小	선택된 색상과 크기가 없습니다
+xml:languageEN	resources.assets	264	nkhwuotti7812-n1_i781	选中的颜色和大小	선택된 색상과 크기
+xml:languageEN	resources.assets	264	nkhwuotti7812-n2_qwfw	测试用颜色	테스트용 색상
+xml:languageEN	resources.assets	264	nkhwuotti7812-n7_okiz	颜色	색상
+xml:languageEN	resources.assets	264	nkhwuotti7812-n10_ssto	 1、文字\n2、文字\n3、文字	 1. 텍스트\n2. 텍스트\n3. 텍스트
+xml:languageEN	resources.assets	264	7eiqguhd81qbh-n5_81qb	捕获	포획
+xml:languageEN	resources.assets	264	zzkx7aluf6l71d-n3_f6l7	山海录-金	산해록-금
+xml:languageEN	resources.assets	264	dbfd7hw3mzli2-n1_mzli	显示	표시
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t6-n3_eg2t	内容	내용
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t4-n2_eg2t	内容	내용
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t	自定义	사용자 지정
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-0	自定义	사용자 지정
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-1	获得道具	아이템 획득
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-2	获得武器	무기 획득
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-3	获得内功	내공 획득
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-4	获得绝轻	절기·경공 획득
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-5	获得其他武功	기타 무공 획득
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-6	获得经验	경험치 획득
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-7	获得蛊虫	고독충 획득
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-8	获得虫罐	고충 항아리 획득
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-9	增加武学经验值	무학 경험치 증가
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-10	跳转地图	지도 이동
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-11	添加队友	동료 추가
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-12	修改六围点数	6대 능력치 포인트 수정
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-13	修改武学等级	무학 레벨 수정
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-14	快速测试对话	대화 빠른 테스트
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n3_eg2t-prompt	输入id或名字	id 또는 이름 입력
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n4_eg2t-prompt	输入数量或等级	수량 또는 레벨 입력
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n5_vbln	执行	실행
+xml:languageEN	resources.assets	264	dbfd7hw3p9tj1-n3_p9tj	执行	실행
+xml:languageEN	resources.assets	264	dbfd7hw3p9tj1-n1_p9tj	aTextInput和中文RequestFocus();	aTextInput 및 중국어 RequestFocus();
+xml:languageEN	resources.assets	264	dbfd7hw3p9tj1-n5_9una	[color=#ff0000]{t1=名字}[/color]显示	[color=#ff0000]{t1=이름}[/color] 표시
+xml:languageEN	resources.assets	264	dbfd7hw3p9tj1-n13_lc8m	查看逻辑	로직 보기
+xml:languageEN	resources.assets	264	dbfd7hw3p9tj1-n14_brbl	生活技能材料包	생활 기술 재료 꾸러미
+xml:languageEN	resources.assets	264	ecwq60wfq6lw3-n5_q6lw	战斗	소모품
+xml:languageEN	resources.assets	264	t5xoh1wyx18yr-n0_x18y	{t1=任务}\n[size=16]{t2=任务任务}[/size]	  {t1=임무}\n[size=20]  {t2=임무 임무}[/size]
+xml:languageEN	resources.assets	264	q753yf2sipsqj-n1_ipsq	{t0=   }控制上下，长按{t1=   }推进	{t0=   }로 위아래 이동, {t1=   } 길게 눌러 진행
+xml:languageEN	resources.assets	264	q3bfh2b6hsbk1o-n1_hsbk	力道 8	역도 8
+xml:languageEN	resources.assets	264	utv61o0gki7018-n32_nxw3	2026年1月8日10:29:50	2026년 1월 8일 10:29:50
+xml:languageEN	resources.assets	264	uxjz93cwti0ohg3p-n2_ti0o	   上阵/下阵队友，    显示解释	   동료 편성/해제,    설명 표시/숨기기
+xml:languageEN	resources.assets	264	if0etckqw6gx2-n3_w6gx	四个名字	이름 네 개
+xml:languageEN	resources.assets	264	if0etckqvbkq3-n3_w6gx	四个名字	이름 네 개
+xml:languageEN	resources.assets	264	erhtwtcpmxt22-n12_crjh	镶嵌{t0=灵气珠}\n（镶嵌后无法替换和拿下）	{t0=영기주} 장착\n(교체하려면 기존 영기주를 파괴해야 함)
+xml:languageEN	resources.assets	264	erhtwtcpmxt22-n12_crjh-texts_0	镶嵌{t0=灵气珠}\n（镶嵌后替换只能销毁原来的灵气珠）	{t0=영기주} 장착\n(교체하려면 기존 영기주를 파괴해야 함)
+xml:languageCH	resources.assets	254	nkhwuotti7812-n0_i781	没有选中的颜色和大小	선택된 색상과 크기가 없습니다
+xml:languageCH	resources.assets	254	nkhwuotti7812-n1_i781	选中的颜色和大小	선택된 색상과 크기
+xml:languageCH	resources.assets	254	nkhwuotti7812-n2_qwfw	测试用颜色	테스트용 색상
+xml:languageCH	resources.assets	254	nkhwuotti7812-n7_okiz	颜色	색상
+xml:languageCH	resources.assets	254	nkhwuotti7812-n10_ssto	 1、文字\n2、文字\n3、文字	 1. 텍스트\n2. 텍스트\n3. 텍스트
+xml:languageCH	resources.assets	254	zzkx7aluf6l71d-n3_f6l7	山海录-金	산해록-금
+xml:languageCH	resources.assets	254	dbfd7hw3mzli2-n1_mzli	显示	표시
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t6-n3_eg2t	内容	내용
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t4-n2_eg2t	内容	내용
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t	自定义	사용자 지정
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-0	自定义	사용자 지정
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-1	获得道具	아이템 획득
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-2	获得武器	무기 획득
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-3	获得内功	내공 획득
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-4	获得绝轻	절기·경공 획득
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-5	获得其他武功	기타 무공 획득
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-6	获得经验	경험치 획득
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-7	获得蛊虫	고독충 획득
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-8	获得虫罐	고충 항아리 획득
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-9	增加武学经验值	무학 경험치 증가
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-10	跳转地图	지도 이동
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-11	添加队友	동료 추가
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-12	修改六围点数	6대 능력치 포인트 수정
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-13	修改武学等级	무학 레벨 수정
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-14	修改生活等级	생활 레벨 수정
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n3_eg2t-prompt	输入id或名字	id 또는 이름 입력
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n4_eg2t-prompt	输入数量或等级	수량 또는 레벨 입력
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n5_vbln	执行	실행
+xml:languageCH	resources.assets	254	dbfd7hw3p9tj1-n3_p9tj	执行	실행
+xml:languageCH	resources.assets	254	dbfd7hw3p9tj1-n1_p9tj	aTextInput和中文RequestFocus();	aTextInput 및 중국어 RequestFocus();
+xml:languageCH	resources.assets	254	dbfd7hw3p9tj1-n5_9una	[color=#ff0000]{t1=名字}[/color]显示	[color=#ff0000]{t1=이름}[/color] 표시
+xml:languageCH	resources.assets	254	dbfd7hw3p9tj1-n13_lc8m	查看逻辑	로직 보기
+xml:languageCH	resources.assets	254	dbfd7hw3p9tj1-n14_brbl	生活技能材料包	생활 기술 재료 꾸러미
+xml:languageCH	resources.assets	254	if0etckqw6gx2-n3_w6gx	四个名字	이름 네 개
+xml:languageCH	resources.assets	254	if0etckqvbkq3-n3_w6gx	四个名字	이름 네 개
+xml:languageCHT	resources.assets	242	nkhwuotti7812-n0_i781	沒有選中的顏色和大小	선택된 색상과 크기가 없습니다
+xml:languageCHT	resources.assets	242	nkhwuotti7812-n1_i781	選中的顏色和大小	선택된 색상과 크기
+xml:languageCHT	resources.assets	242	nkhwuotti7812-n2_qwfw	測試用顏色	테스트용 색상
+xml:languageCHT	resources.assets	242	nkhwuotti7812-n7_okiz	顏色	색상
+xml:languageCHT	resources.assets	242	nkhwuotti7812-n10_ssto	 1、文字\n2、文字\n3、文字	 1. 텍스트\n2. 텍스트\n3. 텍스트
+xml:languageCHT	resources.assets	242	m65pegovjdy41-n8_eizl	開始養蠱	고충 사육 시작
+xml:languageCHT	resources.assets	242	m65pegovjdy41-n8_eizl-texts_0	開始養蠱	고충 사육 시작
+xml:languageCHT	resources.assets	242	m65pegovjdy41-n8_eizl-texts_1	正在養蠱	고독충 사육 중
+xml:languageCHT	resources.assets	242	m65pegovjdy41-n8_eizl-texts_2	打開罐子	항아리 열기
+xml:languageCHT	resources.assets	242	m65pegoveizls-n5_eizl	開始養蠱	고충 사육 시작
+xml:languageCHT	resources.assets	242	m65pegoveizl12-n6_hqv7	養蠱時間：{t0=0}	고충 사육 시간:{t0=0}
+xml:languageCHT	resources.assets	242	m65pegovf6l713-n4_y9l2	最終	최종
+xml:languageCHT	resources.assets	242	57m3oabhhklj0-n6_cerq	是否認輸	항복할까요?
+xml:languageCHT	resources.assets	242	57m3oabhhklj1-n6_hklj	數值\n數值\n數值	수치\n수치\n수치
+xml:languageCHT	resources.assets	242	57m3oabhhklj1-n11_hklj	數值\n數值\n數值	수치\n수치\n수치
+xml:languageCHT	resources.assets	242	57m3oabhhklj1-n5_hklj	更換	교체
+xml:languageCHT	resources.assets	242	57m3oabhhklj1-n12_hklj	選擇上陣蠱蟲	편성할 고충 선택
+xml:languageCHT	resources.assets	242	57m3oabhhklj1-n13_isd3	勝利	승리
+xml:languageCHT	resources.assets	242	57m3oabhhklj1-n13_isd3-texts_0	失敗	패배
+xml:languageCHT	resources.assets	242	57m3oabhhklj1-n13_isd3-texts_def	勝利	승리
+xml:languageCHT	resources.assets	242	57m3oabhhklj1-n19_lj3j	就是現在	바로 지금!
+xml:languageCHT	resources.assets	242	57m3oabhhklj1-n20_lj3j	快躲開	어서 피해!
+xml:languageCHT	resources.assets	242	57m3oabhhklj1-n21_lj3j	振作起來	정신 차려!
+xml:languageCHT	resources.assets	242	57m3oabhhklj1-n45_cucc	蠱藥	고충약
+xml:languageCHT	resources.assets	242	57m3oabhhklj1-n46_cucc	好蠱藥	좋은 고충약
+xml:languageCHT	resources.assets	242	57m3oabhhklj1-n43_cerq	自動	자동
+xml:languageCHT	resources.assets	242	57m3oabhhklj1-n41_cerq	認輸	항복
+xml:languageCHT	resources.assets	242	57m3oabhb0ljvg4d-n9_b0lj	冷卻中\n{t0=1}	재사용 대기 중\n{t0=1}
+xml:languageCHT	resources.assets	242	7eiqguhdk62mo-n18_8wzq	倒計時	남은 시간
+xml:languageCHT	resources.assets	242	7eiqguhdk62mo-n5_9kco	使用蟲餌：無	사용 중인 벌레 미끼:없음
+xml:languageCHT	resources.assets	242	7eiqguhdk62mo-n10_k92c	開始	시작
+xml:languageCHT	resources.assets	242	7eiqguhd81qbh-n5_81qb	捕獲	포획
+xml:languageCHT	resources.assets	242	7eiqguhd9kco2-n6_81qb	使用蟲餌：無	사용 중인 벌레 미끼:없음
+xml:languageCHT	resources.assets	242	7eiqguhdipsqn-n30_h3kh	按{t0=   }捕捉，{t1=   }移動陰影	{t0=   }로 포획, {t1=   }로 그림자 이동
+xml:languageCHT	resources.assets	242	7eiqguhdmxtqi-n3_mxtq	已捕獲	포획 완료
+xml:languageCHT	resources.assets	242	zzkx7aluxbvo1-n28_mzli	待機	대기
+xml:languageCHT	resources.assets	242	zzkx7aluxbvo1-n32_lwqw	按{t1=鼠標左鍵}釋放	{t1=마우스 왼쪽 버튼}으로 사용
+xml:languageCHT	resources.assets	242	zzkx7aluipsqg3v-n1_ipsq	按{t1=鼠標左鍵}釋放	{t1=마우스 왼쪽 버튼}으로 사용
+xml:languageCHT	resources.assets	242	zzkx7aluhoisg4c-n6_povt	自動戰斗	자동 전투
+xml:languageCHT	resources.assets	242	zzkx7alupovtg3h-n6_povt	戰斗速度	전투 속도
+xml:languageCHT	resources.assets	242	zzkx7aluf6l71d-n3_f6l7	山海錄-金	산해록-금
+xml:languageCHT	resources.assets	242	zzkx7aluf6l71c-n4_tpdh	請選擇要使用的催破	사용할 최파를 선택하세요
+xml:languageCHT	resources.assets	242	zzkx7alugj78y-n0_gj78	碾壓勝利	압도적 승리
+xml:languageCHT	resources.assets	242	zzkx7alugj78y-n0_gj78-texts_0	戰斗勝利	전투 승리
+xml:languageCHT	resources.assets	242	zzkx7alugj78y-n0_gj78-texts_1	戰斗失敗	전투 패배
+xml:languageCHT	resources.assets	242	zzkx7alugj78y-n0_gj78-texts_2	暫避鋒芒	일단 물러나기
+xml:languageCHT	resources.assets	242	zzkx7alugj78y-n0_gj78-texts_3	碾壓勝利	압도적 승리
+xml:languageCHT	resources.assets	242	dbfd7hw3mzli2-n1_mzli	顯示	표시
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t6-n3_eg2t	內容	내용
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t4-n2_eg2t	內容	내용
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t	自定義	사용자 지정
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-0	自定義	사용자 지정
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-1	獲得道具	아이템 획득
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-2	獲得武器	무기 획득
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-3	獲得武功(全)	무공 획득(전체)
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-4	獲得隊友武功(全)	동료 무공 획득(전체)
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-5	獲得經驗	경험치 획득
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-6	獲得蠱蟲	고독충 획득
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-7	獲得蟲罐	고충 항아리 획득
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-8	增加武學經驗值	무학 경험치 증가
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-9	跳轉地圖	지도 이동
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-10	添加隊友	동료 추가
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-11	修改六圍點數	6대 능력치 포인트 수정
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-12	修改武學等級	무학 레벨 수정
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-13	修改生活技能經驗	생활 기술 경험치 수정
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-14	快速測試對話	대화 빠른 테스트
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n3_eg2t-prompt	輸入id或名字	id 또는 이름 입력
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n4_eg2t-prompt	輸入數量或等級	수량 또는 레벨 입력
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n5_vbln	執行	실행
+xml:languageCHT	resources.assets	242	dbfd7hw3p9tj1-n3_p9tj	執行	실행
+xml:languageCHT	resources.assets	242	dbfd7hw3p9tj1-n1_p9tj	aTextInput和中文RequestFocus();	aTextInput 및 중국어 RequestFocus();
+xml:languageCHT	resources.assets	242	dbfd7hw3p9tj1-n5_9una	[color=#ff0000]{t1=名字}[/color]顯示	[color=#ff0000]{t1=이름}[/color] 표시
+xml:languageCHT	resources.assets	242	dbfd7hw3p9tj1-n13_lc8m	查看邏輯	로직 보기
+xml:languageCHT	resources.assets	242	dbfd7hw3p9tj1-n14_brbl	生活技能材料包	생활 기술 재료 꾸러미
+xml:languageCHT	resources.assets	242	3a6i7wo5cd2svg5f-n2_nxw3	檢測到存檔沖突	저장 충돌 감지
+xml:languageCHT	resources.assets	242	3a6i7wo5cd2svg5f-n3_nxw3	本地時間{t0=}\n云端時間{t1=}	로컬 시간 {t0=}\n클라우드 시간 {t1=}
+xml:languageCHT	resources.assets	242	3a6i7wo5cd2svg5f-n4_nxw3	保留本地并上傳	로컬 저장을 유지하고 업로드
+xml:languageCHT	resources.assets	242	3a6i7wo5cd2svg5f-n5_nxw3	下載云端并覆蓋	클라우드 저장을 내려받아 덮어쓰기
+xml:languageCHT	resources.assets	242	3a6i7wo5cd2svg5f-n6_cd2s	忽略檢測繼續使用本地	충돌을 무시하고 로컬 저장 사용
+xml:languageCHT	resources.assets	242	ej741r14lfnw1a-n2_lfnw	裝配	장착
+xml:languageCHT	resources.assets	242	ej741r14lfnw1a-n3_txrl	裝配	장착
+xml:languageCHT	resources.assets	242	ej741r14xbvo1b-n4_xbvo	武藝：{t1=99}	무예:{t1=99}
+xml:languageCHT	resources.assets	242	ej741r14xbvo1c-n4_xbvo-texts_def	武藝	무예
+xml:languageCHT	resources.assets	242	ej741r14hqv7g2x-n37_hqv7	體魄：{t0=00}	체백:{t0=00}
+xml:languageCH	resources.assets	254	ej741r14hqv7g2x-n37_hqv7	체력:{t0=00}	체백:{t0=00}
+xml:languageEN	resources.assets	264	ej741r14hqv7g2x-n37_hqv7	체력:{t0=00}	체백:{t0=00}
+xml:languageCHT	resources.assets	242	ej741r14hqv7g2x-n42_hqv7	毒性親和：{t0=0}	독성 친화:{t0=0}
+xml:languageCHT	resources.assets	242	ej741r149nibg3l-n48_9nib	養蠱時間： {t0=0} 	고충 사육 시간:{t0=0}
+xml:languageCHT	resources.assets	242	ej741r14p9tj10-n54_p8x4	價值：{t0=無價}	가치:{t0=값 없음}
+xml:languageCHT	resources.assets	242	ej741r14p9tj10-n24_p9tj	數量：{t1=1}	수량:{t1=1}
+xml:languageCHT	resources.assets	242	ej741r14p9tj10-n37_ir23	山海錄：	산해록:
+xml:languageCHT	resources.assets	242	ej741r14p9tj10-n53_d7vm	傷害類型：{t0=單體傷害}	피해 유형:{t0=단일 피해}
+xml:languageCHT	resources.assets	242	ej741r14p9tj10-n44_xqj6	已學會	습득 완료
+xml:languageCHT	resources.assets	242	ej741r14p9tjp-n9_p9tj	[color=#{t1=ffffff}]{t2=金剛}[/color]	[color=#{t1=ffffff}]{t2=금강}[/color]
+xml:languageCHT	resources.assets	242	ej741r14p9tjp-n15_p9tj	冷卻：{t1=99}	재사용 대기:{t1=99}
+xml:languageCHT	resources.assets	242	ej741r14p9tjp-n27_jrnc	傷害類型：{t0=外}	피해 유형:{t0=외상}
+xml:languageCHT	resources.assets	242	ej741r14p9tjp-n28_jrnc	攻擊范圍：	공격 범위:
+xml:languageCHT	resources.assets	242	ej741r14p9tjp-n29_jrnc	預覽	미리보기
+xml:languageCHT	resources.assets	242	ej741r14revlg3c-n9_p9tj	[color=#{t1=ffffff}]{t2=長度為八的字符串}[/color]	[color=#{t1=ffffff}]{t2=길이 8의 문자열}[/color]
+xml:languageCHT	resources.assets	242	ej741r14revlg3c-n36_fp1m	冷卻：{t1=99}	재사용 대기:{t1=99}
+xml:languageCHT	resources.assets	242	ej741r14p9tj14-n29_p9tj	槽位：\n{t1=無}	슬롯:\n{t1=없음}
+xml:languageCHT	resources.assets	242	ej741r14p9tj14-n34_p9tj	[color=#{t1=ffffff}]兩件套{t2=（已激活）}[/color]：{t3=無}	[color=#{t1=ffffff}]2세트{t2=(활성화)}[/color]:{t3=없음}
+xml:languageCHT	resources.assets	242	ej741r14p9tj14-n35_p9tj	[color=#{t1=ffffff}]四件套{t2=（已激活）}[/color]：{t3=無}	[color=#{t1=ffffff}]4세트{t2=(활성화)}[/color]:{t3=없음}
+xml:languageCHT	resources.assets	242	ej741r14p9tj14-n36_p9tj	[color=#{t1=ffffff}]六件套{t2=（已激活）}[/color]：{t3=無}	[color=#{t1=ffffff}]6세트{t2=(활성화)}[/color]:{t3=없음}
+xml:languageCHT	resources.assets	242	ej741r14txrlg1q-n33_j7bg	攻擊倍率：{t1=1}	공격 배율:{t1=1}
+xml:languageCHT	resources.assets	242	ej741r14txrlg1q-n34_rhqi	適用武功：{t1=1}	적용 무공:{t1=1}
+xml:languageCHT	resources.assets	242	ej741r14txrlg1q-n41_p8x4	價值：{t0=無價}	가치:{t0=값 없음}
+xml:languageCHT	resources.assets	242	ej741r14kccag2d-n3_kcca	空插槽 （等級{t0=1}）	빈 슬롯 (레벨 {t0=1})
+xml:languageCHT	resources.assets	242	ej741r14tpdhvg47-n3_kcca	空插槽 （等級{t0=1}）	빈 슬롯 (레벨 {t0=1})
+xml:languageCHT	resources.assets	242	ej741r14gy6qi-n7_gy6q	[color=#{t1=00ff66}]{t2=金剛經金剛經金剛經}[/color]	[color=#{t1=00ff66}]{t2=금강경 금강경 금강경}[/color]
+xml:languageCHT	resources.assets	242	ej741r14gy6qi-n9_gy6q	內	내
+xml:languageCHT	resources.assets	242	ej741r14l0ijvg49-n7_gy6q	[color=#{t1=00ff66}]{t2=金剛經金剛經金剛經}[/color]	[color=#{t1=00ff66}]{t2=금강경 금강경 금강경}[/color]
+xml:languageCHT	resources.assets	242	ej741r14l0ijvg49-n9_gy6q	內	내
+xml:languageCHT	resources.assets	242	ej741r14jfszhg3u-n2_ti0o	    顯示/關閉解釋	    설명 표시/숨기기
+xml:languageCHT	resources.assets	242	ej741r14taxhvg4h-n4_mj94	  鎖定/不鎖定	  잠금/잠금 해제
+xml:languageCHT	resources.assets	242	ej741r14zkq9g39-n1_zkq9	2時2刻	2시 2각
+xml:languageCHT	resources.assets	242	m6g5i81psnup4-n0_fnay	長按{t0=Esc}跳過	{t0=Esc} 길게 눌러 건너뛰기
+xml:languageCHT	resources.assets	242	m6g5i81psnup0-n6_snup	感謝您游玩我們的游戲	게임을 플레이해 주셔서 감사합니다
+xml:languageCHT	resources.assets	242	m6g5i81psnup1-n0_snup	制作者名單	제작진
+xml:languageCHT	resources.assets	242	m6g5i81psnup1-n4_snup	特別鳴謝	특별 감사
+xml:languageCHT	resources.assets	242	estf58eemom31-n4_dtv2	請選擇要擺放的物品	배치할 아이템을 선택하세요
+xml:languageCHT	resources.assets	242	estf58eemom31-n3_9s9s	確定	확인
+xml:languageCHT	resources.assets	242	unkj0tw2i254b-n1_i254	釣竿：{t0=無}	낚싯대:{t0=없음}
+xml:languageCHT	resources.assets	242	unkj0tw2i254b-n2_i254	誘餌：{t0=無}	미끼:{t0=없음}
+xml:languageCHT	resources.assets	242	unkj0tw2ipsqg3h-n34_epwz	{t0=左鍵}敲暈魚兒	{t0=왼쪽 클릭}으로 물고기를 기절시킨다
+xml:languageCHT	resources.assets	242	unkj0tw2otzk1-n5_i254	開始	시작
+xml:languageCHT	resources.assets	242	unkj0tw2otzk1-n9_ing2	開始	시작
+xml:languageCHT	resources.assets	242	3yklb750kxa93-n6_j111	隱藏	숨기기
+xml:languageCHT	resources.assets	242	438m4eumcx2b12-n3_cx2b	買 定 離 手 ！	베팅 완료!
+xml:languageCHT	resources.assets	242	438m4eumcx2b11-n2_cx2b	為“{t0=四}”下注：	‘{t0=사}’에 베팅:
+xml:languageCHT	resources.assets	242	2sih3bfms8wa1-n1_s8wa	請重新來過	다시 도전하세요
+xml:languageCHT	resources.assets	242	2sih3bfms8wa1-n2_s8wa	讀取進度	이어하기
+xml:languageCHT	resources.assets	242	2sih3bfms8wa1-n3_s8wa	回主菜單	주 메뉴로
+xml:languageCHT	resources.assets	242	2sih3bfms8wa1-n4_s8wa	退出游戲	게임 종료
+xml:languageCHT	resources.assets	242	s9q44qq6qjax0-n3_qjax	別跑！[size=32]！[/size][size=34]！[/size]	도망가지 마![size=32]![/size][size=34]![/size]
+xml:languageCHT	resources.assets	242	ecwq60wfrkj3g3s-n5_rkj3	了然大師的飲食日志1	요연 대사의 식사 일지 1
+xml:languageCHT	resources.assets	242	e0lgejxzlzga16-n7_gy6q	[color=#{t1=00ff66}]{t2=金剛經金剛經金剛經}[/color]	[color=#{t1=00ff66}]{t2=금강경 금강경 금강경}[/color]
+xml:languageCHT	resources.assets	242	e0lgejxzlzga16-n9_gy6q	內	내
+xml:languageCHT	resources.assets	242	e0lgejxzbpwa10-n2_bpwa	內功	내공
+xml:languageCHT	resources.assets	242	e0lgejxzbpwa10-n7_bpwa	[color=#{t1=f00000}]{t2=降龍十八掌}[/color]	[color=#{t1=f00000}]{t2=항룡십팔장}[/color]
+xml:languageCHT	resources.assets	242	e0lgejxzgy6q4-n14_g31c	門派	문파
+xml:languageCHT	resources.assets	242	e0lgejxzgy6q4-n18_g31c	武學	무학
+xml:languageCHT	resources.assets	242	gp8bm6eefp1mg44-n3_nxw3	花費1000000000000學習武學	1000000000000을 소모해 무학 습득
+xml:languageCHT	resources.assets	242	eavpcinwmxt20-n4_ls7u	剩余15分鐘	15분 남음
+xml:languageCHT	resources.assets	242	eavpcinwmxt26-n2_mxt2	禾興城	화흥성
+xml:languageCHT	resources.assets	242	t5xoh1wyx18yr-n0_x18y	  {t1=任務}\n[size=20]  {t2=任務任務}[/size]	  {t1=임무}\n[size=20]  {t2=임무 임무}[/size]
+xml:languageCHT	resources.assets	242	t5xoh1wyhsfn10-n0_hsfn-texts_2	雜	기타
+xml:languageCHT	resources.assets	242	0gp9cqfgb3wwd-n5_b3ww	地圖	지도
+xml:languageCHT	resources.assets	242	0gp9cqfgevgd1d-n2_h3kh	地點名字	장소 이름
+xml:languageCHT	resources.assets	242	0gp9cqfgqjn31y-n3_qjn3	任務指引	임무 안내
+xml:languageCHT	resources.assets	242	0gp9cqfgipsq1p-n1_ipsq	移動地圖	지도 이동
+xml:languageCHT	resources.assets	242	0gp9cqfgu5exvg4m-n6_8d9g	記錄	표식
+xml:languageCHT	resources.assets	242	0gp9cqfgnk0u0-n6_hqx7	是否傳送到{t0=地點}	{t0=장소}까지 이동할까요?
+xml:languageCHT	resources.assets	242	0gp9cqfgnk0u0-n6_hqx7-texts_0	是否刪除記錄點	표식 지점을 삭제할까요?
+xml:languageCHT	resources.assets	242	0gp9cqfgnk0u0-n6_hqx7-texts_def	是否傳送到{t0=地點}	{t0=장소}까지 이동할까요?
+xml:languageCHT	resources.assets	242	0gp9cqfgnk0u1-n9_b3ww	世界地圖	세계 지도
+xml:languageCHT	resources.assets	242	eqipx6q9z204n-n0_mxt2	   正文內容	   본문 내용
+xml:languageCHT	resources.assets	242	eqipx6q9ipsqo-n3_ipsq	   滑動查看文本，    追蹤任務	   스크롤로 내용 보기,    임무 추적
+xml:languageCHT	resources.assets	242	eqipx6q9mxt21-n3_mxt2	雜項	기타
+xml:languageCHT	resources.assets	242	q753yf2sipsqj-n1_ipsq	{t0=   }移動控制上下，長按{t1=   }推進	{t0=   }로 위아래 이동, {t1=   } 길게 눌러 진행
+xml:languageCHT	resources.assets	242	q753yf2sipsqj-n6_qjn3	   長按慢速	   길게 눌러 천천히
+xml:languageCHT	resources.assets	242	q753yf2swclb1-n6_bwa5	數量：{t0=1}	수량:{t0=1}
+xml:languageCHT	resources.assets	242	swgl1socsv7x0-n1_sv7x	資源正在解壓中	리소스 압축 해제 중
+xml:languageCHT	resources.assets	242	q3bfh2b6hsbk1o-n1_hsbk	力道 8	역도 8
+xml:languageCHT	resources.assets	242	q3bfh2b6hsbk1g-n2_bpwa	內功	내공
+xml:languageCHT	resources.assets	242	q3bfh2b6hsbk1g-n7_bpwa	[color=#{t1=f00000}]{t2=降龍十八掌}[/color]	[color=#{t1=f00000}]{t2=항룡십팔장}[/color]
+xml:languageCHT	resources.assets	242	utv61o0gki7018-n32_nxw3	2026年1月8日10:29:50	2026년 1월 8일 10:29:50
+xml:languageCHT	resources.assets	242	5ech8wwnmj94g2b-n8_u4ub	全部賣出/買入	전부 판매/구매
+xml:languageCHT	resources.assets	242	5ech8wwnmj94g2b-n9_u4ub	輸入數量賣出/買入	수량을 입력해 판매/구매
+xml:languageCHT	resources.assets	242	5ech8wwnkvlb3-n24_mj94	數	수량
+xml:languageCHT	resources.assets	242	5ech8wwnnpcmf-n23_ejpa	不可售賣	판매 불가
+xml:languageCHT	resources.assets	242	5ech8wwnnpcmf-n9_npcm	倉冰冰的雜貨鋪	창빙빙의 잡화점
+xml:languageCHT	resources.assets	242	5ech8wwnkvlb1-n22_npcm	還價	흥정
+xml:languageCHT	resources.assets	242	09o5ym8hgaefk-n10_dgmk	[color=#{t0=cccccc}]需要{t1=鍛造}等級{t2=10}[/color]	[color=#{t0=cccccc}]{t1=단조} {t2=10}레벨 필요[/color]
+xml:languageCHT	resources.assets	242	09o5ym8hep5kg2f-n3_ep5k	鐵匠：6級	대장장이:6레벨
+xml:languageCHT	resources.assets	242	09o5ym8hgaefm-n6_gaef	請選擇	선택하세요
+xml:languageCHT	resources.assets	242	09o5ym8hi781j-n7_i781	標題	제목
+xml:languageCHT	resources.assets	242	09o5ym8hi7811-n11_i781-texts_1	織  造	직  조
+xml:languageCHT	resources.assets	242	09o5ym8hi7811-n11_i781-texts_3	烹  飪	요  리
+xml:languageCHT	resources.assets	242	09o5ym8hi7811-n11_i781-texts_def	鍛  造	단  조
+xml:languageCHT	resources.assets	242	09o5ym8hi7811-n33_rgj8	請去xx界面	xx 화면으로 이동하세요
+xml:languageCHT	resources.assets	242	09o5ym8hi7811-n41_di3q	隨機詞條	무작위 옵션
+xml:languageCHT	resources.assets	242	9zcjlyp6tnwdhg3s-n2_ti0o	    顯示詳情	    상세 정보 표시
+xml:languageCHT	resources.assets	242	9zcjlyp6fptu2-n3_fptu	技藝	기예
+xml:languageCHT	resources.assets	242	9zcjlyp6fptu1-n1_ryma	點數：{t0=0}	포인트:{t0=0}
+xml:languageCHT	resources.assets	242	uxjz93cwdsf7hg3r-n3_dsf7	上陣	편성
+xml:languageCHT	resources.assets	242	uxjz93cwing2w-n10_ing2	著火：{t0=0}（{t1=0}）	화상:{t0=0}({t1=0})
+xml:languageCHT	resources.assets	242	uxjz93cwpnme10-n9_d4ak	蠱蟲	고독충
+xml:languageCHT	resources.assets	242	uxjz93cwti0ohg3p-n2_ti0o	   上陣/下陣隊友，    顯示/關閉解釋	   동료 편성/해제,    설명 표시/숨기기
+xml:languageCHT	resources.assets	242	if0etckqw6gx2-n3_w6gx	四個名字	이름 네 개
+xml:languageCHT	resources.assets	242	if0etckqvbkq3-n3_w6gx	四個名字	이름 네 개
+xml:languageCHT	resources.assets	242	lkcs51rceum51-n6_calp	等待到{t0=時間}	{t0=시간}까지 기다리기
+xml:languageCHT	resources.assets	242	9ug9kg6jvim2g-n8_vim2	等級提升	레벨 상승
+xml:languageCHT	resources.assets	242	9ug9kg6jvim2g-n6_vim2	屬性點+ {t0=1}	능력치 포인트 +{t0=1}
+xml:languageCHT	resources.assets	242	9ug9kg6jvim2g-n7_vim2	特性點 + {t0=1}	특성 포인트 +{t0=1}
+xml:languageCHT	resources.assets	242	9ug9kg6jvim2l-n0_vim2	屬性點 + 20	능력치 포인트 +20
+xml:languageCHT	resources.assets	242	9ug9kg6jl39qr-n8_vim2	開悟	깨달음
+xml:languageCHT	resources.assets	242	9ug9kg6j901sq-n6_vim2	悟性點+ {t0=1}	오성 포인트 +{t0=1}
+xml:languageCHT	resources.assets	242	m0fgvsxpjjdfw-n1_jjdf	歡迎試玩\n您本次試玩一共獲得了\n銀錢  {t0=0}\n(所有道具裝備均已折算成銀錢)\n可喜可賀~	체험판을 플레이해 주셔서 감사합니다\n이번 체험에서 획득한 은전\n은전  {t0=0}\n(모든 아이템과 장비는 은전으로 환산되었습니다)\n축하합니다~
+xml:languageCHT	resources.assets	242	m0fgvsxpt9aou-n0_t9ao	章節	장
+xml:languageCHT	resources.assets	242	m0fgvsxpt9aou-n2_t9ao	開始	시작
+xml:languageCHT	resources.assets	242	m0fgvsxpmawvy-n0_t9ao	章節	장
+xml:languageCHT	resources.assets	242	1xgxc385mj94g2b-n12_u4ub	輸入數量放入/拿出	수량을 입력해 넣기/꺼내기
+xml:languageCHT	resources.assets	242	1xgxc385kvlb3-n24_mj94	數	수량
+xml:languageCHT	resources.assets	242	1xgxc385npcmf-n9_npcm	倉庫	창고
+xml:languageCHT	resources.assets	242	1xgxc385npcmf-n9_npcm-texts_def	倉庫	창고
+xml:languageCHT	resources.assets	242	1xgxc385kvlb1-n21_npcm	確定	확인
+xml:languageCHT	resources.assets	242	erhtwtcprkj3g3t-n5_rkj3	了然大師的飲食日志1	요연 대사의 식사 일지 1
+xml:languageCHT	resources.assets	242	erhtwtcpmxt22-n12_crjh	鑲嵌{t0=靈氣珠}\n(鑲嵌后若想更換，只能銷毀)	{t0=영기주} 장착\n(교체하려면 기존 영기주를 파괴해야 함)
+xml:languageCHT	resources.assets	242	erhtwtcpmxt22-n12_crjh-texts_0	鑲嵌{t0=靈氣珠}\n(鑲嵌后若想更換，只能銷毀)	{t0=영기주} 장착\n(교체하려면 기존 영기주를 파괴해야 함)
+xml:languageCHT	resources.assets	242	erhtwtcpmxt22-n12_crjh-texts_1	銷毀{t0=靈氣珠}	{t0=영기주} 파괴
+xml:languageCHT	resources.assets	242	erhtwtcpmxt22-n12_crjh-texts_def	鑲嵌{t0=靈氣珠}\n（鑲嵌后拿下只能銷毀道具）	{t0=영기주} 장착\n(분리하려면 아이템을 파괴해야 함)
+xml:languageCHT	resources.assets	242	erhtwtcps6uc4-n2_s6uc	頭部	머리
+xml:languageCHT	resources.assets	242	erhtwtcps6uc4-n3_s6uc	上裝	상의
+xml:languageCHT	resources.assets	242	erhtwtcps6uc4-n4_s6uc	下裝	하의
+xml:languageCHT	resources.assets	242	erhtwtcps6uc4-n5_s6uc	配飾	장신구
+xml:languageCHT	resources.assets	242	q8wg4mkmh00lm-n12_u4ub	輸入數量放入/拿出	수량을 입력해 넣기/꺼내기
+xml:languageCHT	resources.assets	242	q8wg4mkmh00li-n24_mj94	數	수량
+xml:languageCHT	resources.assets	242	q8wg4mkmh00l11-n21_npcm	確定	확인
+xml:languageCHT	resources.assets	242	i3qp7bhwi6367-n1_i636	旋轉選擇界面，松開	돌려 화면 선택, 놓으면
+xml:languageCHT	resources.assets	242	i3qp7bhwi6367-n5_i636	打開界面。	화면을 엽니다.
+xml:languageCHT	resources.assets	242	i3qp7bhwi6361-n17_i636	游歷	유람
+text-font	sharedassets0.assets	9418	m_Font	3/10102	0/745
+#
+# ── r2 실기 화면 수정 3건 (2026-12-23 실기 확인) ──────────────────────────────
+# 1) 고독충 목록 빈 칸: 없음 -> 무
+#    원문 Common/Com/ItemItem/ItemBeetle.xml m_empty = 無, v0.9.8 번역이 '없음'으로 옮겼다.
+#    한 글자 폭 칸이라 두 음절이 칸 테두리를 넘었다(실기 party.png). 같은 無를 쓰는 다른
+#    문자열(슬롯:{t1=無}, 낚싯대/미끼 없음 등)은 넓은 칸이라 그대로 둔다.
+#    source 칸은 이 파일을 다시 만들 때의 기저(R1, v1.16-20261128 자산)에 있는 현재 값이다.
+# 2) 저장/불러오기 목록 버튼: 덮기 -> 삭제
+#    원문 SaveData/Com/ListItem.xml mz=Delete = 刪(삭제). 이 항목 컴포넌트는 저장과 불러오기
+#    화면이 함께 쓰므로 양쪽에 맞는 '삭제'로 고친다. 같은 오브젝트의 Chong(重) 필드(중)는
+#    이때는 손대지 않았고, r4에서 아래에서 두 화면 모두에 맞는 '선택'으로 고친다.
+# 3) 무학 목록 9번째 분류: 마음 -> 심법  (행 없음; r3가 패키지 자산에서 고친다)
+#    원문은 心法이다. v0.9.8 번역이 心을 '마음'으로 옮기면서 '법'이 빠졌다.
+#    실제 출처는 StreamingAssets/KFTypeTable.bytes(ExcelData KFTypeTable) 9번째 행 name2다
+#    (name='음', name2='마음', 앞선 분류는 도법/검법/권법/곤법/퇴법/편법/장법/지법).
+#    r2가 global-metadata.dat 문자열 리터럴 3복사분을 고쳤지만 화면은 '마음' 그대로였다:
+#    이 화면 글자는 metadata 리터럴이 아니라 이 표가 그린다.
+#    배포본 manifest의 이 항목은 clean-original 9a370f8d… -> xdelta 1단계 -> 4754282e…(T1)이다.
+#    순정 원본(9a370f8d…)은 어느 호스트에도 없지만 T1은 검증 PC의 Steam 폴더에 있다. r3는 manifest에
+#    기록된 이전 목표 해시와 정확히 일치하는 파일(T1)을 직접 입력으로 받아(build_package
+#    --previous-target-dir) T1 -> T2(9번째 행 name2 '심법') 델타만 추가한다. 1단계(원본 -> T1)는
+#    이미 공개된 배포본과 같은 payload라 바뀌지 않는다.
+#    이 자료(TSV)에 행이 없는 이유: 대상이 resources.assets의 XML/패키지 문자열이 아니라
+#    StreamingAssets 표 파일이고, 패치 도구(patch_assets.py)의 행 종류가 아니다.
+#
+xml:languageEN	resources.assets	264	ej741r14mxtqg3a-n5_pnme	없음	무
+xml:languageCH	resources.assets	254	ej741r14mxtqg3a-n5_pnme	없음	무
+xml:languageCHT	resources.assets	242	ej741r14mxtqg3a-n5_pnme	없음	무
+xml:languageEN	resources.assets	264	utv61o0gnxw3k-n33_p9tj	덮기	삭제
+xml:languageCH	resources.assets	254	utv61o0gnxw3k-n33_p9tj	덮기	삭제
+xml:languageCHT	resources.assets	242	utv61o0gnxw3k-n33_p9tj	덮기	삭제
+# 4) FairyGUI 패키지 문자열표(치트 패널 Cheat_fui): 중국어 -> 한국어
+#    이 화면 글자는 언어 XML이 아니라 resources.assets의 FairyGUI 문자열표가 직접 그린다.
+#    v0.9.8 번역이 손대지 않아 패키지 기본값이 중국어로 남아 있었다(실기 r2에서 확인).
+#    CH·EN 표의 같은 키 번역은 항목이 한 칸 밀려 있어(예: -9 지도 이동이 -10에 붙음) 믿을 수 없고,
+#    CHT 표가 원문과 일치한다. 그래서 아래 pkg 행은 CHT 번역을 쓴다. 밀린 CH·EN 행은 XML 쪽에
+#    그대로 남으므로 PACKAGE_EXCEPTIONS에 근거를 적어 check가 막지 않게 한다.
+#    kind=pkg:<패키지명>, key는 FairyGUI 요소 ID, source는 현재 패키지 값이다.
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t	自定义	사용자 지정
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-0	自定义	사용자 지정
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-1	获得道具	아이템 획득
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-10	添加队友	동료 추가
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-11	修改六围点数	6대 능력치 포인트 수정
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-12	修改武学等级	무학 레벨 수정
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-13	修改生活技能经验	생활 기술 경험치 수정
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-14	快速测试对话	대화 빠른 테스트
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-2	获得武器	무기 획득
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-3	获得武功(全)	무공 획득(전체)
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-4	获得队友武功(全)	동료 무공 획득(전체)
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-5	获得经验	경험치 획득
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-6	获得蛊虫	고독충 획득
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-7	获得虫罐	고충 항아리 획득
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-8	增加武学经验值	무학 경험치 증가
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-9	跳转地图	지도 이동
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n3_eg2t-prompt	输入id或名字	id 또는 이름 입력
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n4_eg2t-prompt	输入数量或等级	수량 또는 레벨 입력
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n5_vbln	执行	실행
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t4-n2_eg2t	内容	내용
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t6-n3_eg2t	内容	내용
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3mzli2-n1_mzli	显示	표시
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3p9tj1-n13_lc8m	查看逻辑	로직 보기
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3p9tj1-n14_brbl	生活技能材料包	생활 기술 재료 꾸러미
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3p9tj1-n3_p9tj	执行	실행
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3p9tj1-n5_9una	[color=#ff0000]{t1=名字}[/color]显示	[color=#ff0000]{t1=이름}[/color] 표시
+#
+# ── r3 잔여 14건 (패키지 문자열표를 정답으로 확정) ─────────────────────────────
+# 화면을 그리는 것은 FairyGUI 패키지 문자열표다. 아래 키들은 패키지가 이미 한국어를
+# 그리는데 XML 행의 문구만 달라 check가 막던 것이다(리드 결정: 패키지 유지, XML을 맞춤).
+#   t5xoh1wyx18yr-n0_x18y (MainBottom_fui)      [size=16]/공백 표기만 달랐다 -> 패키지 문구
+#   uxjz93cwti0ohg3p-n2_ti0o (StateBag_fui)     EN 행에만 '/숨기기'가 빠져 있었다
+#   erhtwtcpmxt22-n12_crjh/-texts_0/-texts_1/-texts_def (Weapon_fui)
+#       패키지는 '(교체하려면 기존 영기주를 파괴해야 함)'·'{t0=영기주} 파괴'
+#   m65pegovjdy41-n8_eizl-texts_1 (AmbrosiaBeetle_fui)  CHT만 '고충', 패키지는 '고독충'
+#   i3qp7bhwi6367-n1_i636 (Wheel_fui)            기존값 유지: 뒤 요소 n5_i636 '화면을 엽니다.'와
+#       이어지는 문장이라 XML의 '손을 떼면 적용'이 틀렸다 (EN 표가 패키지와 같다)
+#   ecwq60wfq6lw3-n5_q6lw (ItemBag_fui)          순정 CHT 표 '用品', 순정 패키지 '用品'인데
+#       EN 표만 战斗(전투)다. 원문은 소모품 계열(用品)이므로 패키지 '소모품' 유지, EN 행을 맞춤
+#   ej741r14hqv7g2x-n37_hqv7 (Common_fui)        體魄의 한국어 이름은 '체백'이다. 리드 확인 근거:
+#       실기 능력치 화면이 '역도·체백·감지·경맥·영교 405, 속도 200'으로 나오고
+#       (실기 검증 기록 r2), 게임 자료의 '체백 40 판정' 임무 문구와 공개
+#       세이브 에디터의 능력치 표(web/editor-src/stats.js: PhysicalPower=체백)도 같은 이름을 쓴다.
+#       '체력'은 '체력과 내력을 회복'처럼 일반 말로도 쓰여 뜻이 겹치므로 능력치 이름을 '체력'으로
+#       옮긴 v0.9.8 번역이 오역이었다.
+#       순정 원문은 CHT '體魄：{t0=00}', CH·EN '体魄：{t0=00}'이고 Common_fui 패키지 문자열
+#       인덱스 51도 '体魄：{t0=00}'(이 요소만 읽는다 shares=1)이다. 세 표와 패키지를 모두
+#       '체백:{t0=00}'으로 맞춘다. 공개판 source는 CH·EN '체력:{t0=00}', CHT '體魄：{t0=00}'이라
+#       CH·EN·CHT 세 행 모두 바꾼다. r3 적용표 package-strings-r3.tsv가 CHT 행을 뺀 것은 기저 r2
+#       자산의 CHT가 이미 '체백:{t0=00}'이었기 때문이다.
+#       같은 體魄이 나오는 uxjz93cwnxw31-n50_lfnw(StateBag_fui 인덱스 161, shares=1)는 공개판
+#       값이 이미 '체백:'이다(순정 원문 CHT '體魄：', CH·EN '体魄：'). 누적표의 source도 공개판 값
+#       '체백:'이라 korean과 같고 바꾸지도 건너뜀으로 세지도 않는다.
+#       순정 자산(0d8f2f11)의 패키지 문자열표와 세 xml 표에서 體魄·体魄을 모두 찾아 대조한 결과
+#       이 두 요소가 전부이고, 體魄을 '체력'으로 옮긴 다른 요소는 없다.
+#   ej741r14mxtqg3a-n5_pnme (Common_fui)        한 글자 폭 칸이라 XML 쪽 '무'가 정답이다.
+#       공개판 패키지 값은 '없음'(순정 원문 '無')이고 누적표의 source는 그 공개판 값이다.
+#       패키지 문자열 인덱스 750을 이 요소만 읽으므로(shares=1) 다른 無 요소는 건드리지 않는다
+#       (pkg 행을 아래에 둔다; fgui_pkg.patch는 같은 문자열이 이미 있으면 그 인덱스를 다시 쓰고
+#       없을 때만 새 문자열로 추가한다. Common_fui에는 '무'가 없어 새 문자열로 붙는다)
+#
+#       치트 패널 로직 보기 문자열도 패키지에 중국어로 남아 있어(和中文) 같은 값으로 바꾼다:
+#       같은 키를 3표가 모두 'aTextInput 및 중국어 RequestFocus();'로 번역했고 패키지 인덱스를
+#       이 요소만 읽는다. 이 한 행을 넣으면 감사 결과에 중국어 패키지 문자열이 0이 된다.
+# erhtwtcpmxt22-n12_crjh-texts_1 의 EN 행은 뺐다: 순정 EN 표 원문 '销毁灵气珠'에 {t0} 토큰이
+# 없어 EN 값으로는 패키지가 그리는 '{t0=영기주} 파괴'와 같아질 수 없고(토큰 서명 검사),
+# 그 EN 값은 화면에 쓰이지도 않는다(패키지가 원문과 다르면 번역 대체가 일어나지 않는다).
+xml:languageCHT	resources.assets	242	uxjz93cwnxw31-n50_lfnw	체백:	체백:
+xml:languageCH	resources.assets	254	uxjz93cwnxw31-n50_lfnw	체백:	체백:
+xml:languageEN	resources.assets	264	uxjz93cwnxw31-n50_lfnw	체백:	체백:
+pkg:Common_fui	resources.assets	265	ej741r14mxtqg3a-n5_pnme	없음	무
+pkg:StateBag_fui	resources.assets	235	uxjz93cwnxw31-n50_lfnw	체백:	체백:
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3p9tj1-n1_p9tj	aTextInput和中文RequestFocus();	aTextInput 및 중국어 RequestFocus();
+pkg:Common_fui	resources.assets	265	ej741r14hqv7g2x-n37_hqv7	체력:{t0=00}	체백:{t0=00}
+
+#
+# ── r4 저장·불러오기 목록 표식 (2026-12-24) ──────────────────────────────────
+# SaveData_fui ListItem2/n35_kqw9 (오브젝트 이름 Chong, 원문 重)은 GTextField(type 6)다.
+# 터치 플래그는 1이지만 FairyGUI GTextField는 터치를 받지 않고, gear 블록은 비어 있으며
+# 컴포넌트 컨트롤러(Type/Click/Empty, SaveDataPanel의 SurePanel/Page)에도 걸리지 않는다.
+# 문자열 인덱스 47을 읽는 요소는 이 하나뿐(shares=1)이다. 패키지 기본값은 v0.9.8 번역 때
+# '덮기'로 바뀌어 있었고 공개판 xml CHT/EN에는 '重'이 남아 있었다(r2·r3 내부 판은 '중').
+# 누적표의 source는 공개판 값 '重'(순정 원문도 '重')과 패키지 '덮기'다. 重은 회차·중요 저장 같은
+# 특정 상태 표식이 아니라 저장이 있는 모든 칸(수동·빠른·자동, 저장·불러오기 두 화면)에 뜨는
+# 표식이므로 두 화면 모두에 맞는 '선택'으로 패키지와 xml을 맞춘다. languageCH에는 이 키가 없다.
+# global-metadata.dat에는 n35_kqw9·utv61o0gki7018·Chong(독립 문자열) 리터럴이 없어 코드가
+# 이 요소를 이름으로 직접 다루는 흔적은 확인되지 않았다.
+xml:languageCHT	resources.assets	242	utv61o0gki7018-n35_kqw9	重	선택
+xml:languageEN	resources.assets	264	utv61o0gki7018-n35_kqw9	重	선택
+pkg:SaveData_fui	resources.assets	215	utv61o0gki7018-n35_kqw9	덮기	선택

@@ -1,0 +1,105 @@
+# FairyGUI 패키지 기본값 감사 결과 (r2 배포 자산 대비 언어 XML 306행)
+# 감사: tools/audit_package_defaults.py --data display-leaks-v1.16-20261128.tsv --assets r2 resources.assets
+# 결과: 정상 176행(174키) / 낡음 99행(39키) / XML만 있음 33행(13키) / 값없음 0
+# 주의: 같은 키에 EN/CH/CHT 세 표의 번역이 다르고, CH(EN) 표의 치트 패널 번역은 한 칸씩 밀려 있다.
+#       그래서 이 목록은 '결정 자료'다. 실제로 고친 행은 package-strings-r3.tsv(CHT 기준) 참고.
+# kind	asset	path_id	key	source	korean	package	element	current_package_value	shares
+xml:languageCHT	resources.assets	242	m65pegovjdy41-n8_eizl-texts_1	正在養蠱	고충 사육 중	AmbrosiaBeetle_fui	BeetleCom/n8_eizl	고독충 사육 중	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t	自定义	사용자 지정	Cheat_fui	GetAwardLabel/n1_eg2t	自定义	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t	自定義	사용자 지정	Cheat_fui	GetAwardLabel/n1_eg2t	自定义	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t	自定义	사용자 지정	Cheat_fui	GetAwardLabel/n1_eg2t	自定义	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-0	自定义	사용자 지정	Cheat_fui	GetAwardLabel/n1_eg2t	自定义	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-0	自定義	사용자 지정	Cheat_fui	GetAwardLabel/n1_eg2t	自定义	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-0	自定义	사용자 지정	Cheat_fui	GetAwardLabel/n1_eg2t	自定义	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-1	获得道具	아이템 획득	Cheat_fui	GetAwardLabel/n1_eg2t	获得道具	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-1	獲得道具	아이템 획득	Cheat_fui	GetAwardLabel/n1_eg2t	获得道具	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-1	获得道具	아이템 획득	Cheat_fui	GetAwardLabel/n1_eg2t	获得道具	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-10	跳转地图	지도 이동	Cheat_fui	GetAwardLabel/n1_eg2t	添加队友	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-10	添加隊友	동료 추가	Cheat_fui	GetAwardLabel/n1_eg2t	添加队友	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-10	跳转地图	지도 이동	Cheat_fui	GetAwardLabel/n1_eg2t	添加队友	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-11	添加队友	동료 추가	Cheat_fui	GetAwardLabel/n1_eg2t	修改六围点数	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-11	修改六圍點數	6대 능력치 포인트 수정	Cheat_fui	GetAwardLabel/n1_eg2t	修改六围点数	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-11	添加队友	동료 추가	Cheat_fui	GetAwardLabel/n1_eg2t	修改六围点数	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-12	修改六围点数	6대 능력치 포인트 수정	Cheat_fui	GetAwardLabel/n1_eg2t	修改武学等级	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-12	修改武學等級	무학 레벨 수정	Cheat_fui	GetAwardLabel/n1_eg2t	修改武学等级	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-12	修改六围点数	6대 능력치 포인트 수정	Cheat_fui	GetAwardLabel/n1_eg2t	修改武学等级	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-13	修改武学等级	무학 레벨 수정	Cheat_fui	GetAwardLabel/n1_eg2t	修改生活技能经验	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-13	修改生活技能經驗	생활 기술 경험치 수정	Cheat_fui	GetAwardLabel/n1_eg2t	修改生活技能经验	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-13	修改武学等级	무학 레벨 수정	Cheat_fui	GetAwardLabel/n1_eg2t	修改生活技能经验	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-14	修改生活等级	생활 레벨 수정	Cheat_fui	GetAwardLabel/n1_eg2t	快速测试对话	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-14	快速測試對話	대화 빠른 테스트	Cheat_fui	GetAwardLabel/n1_eg2t	快速测试对话	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-14	快速测试对话	대화 빠른 테스트	Cheat_fui	GetAwardLabel/n1_eg2t	快速测试对话	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-2	获得武器	무기 획득	Cheat_fui	GetAwardLabel/n1_eg2t	获得武器	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-2	獲得武器	무기 획득	Cheat_fui	GetAwardLabel/n1_eg2t	获得武器	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-2	获得武器	무기 획득	Cheat_fui	GetAwardLabel/n1_eg2t	获得武器	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-3	获得内功	내공 획득	Cheat_fui	GetAwardLabel/n1_eg2t	获得武功(全)	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-3	獲得武功(全)	무공 획득(전체)	Cheat_fui	GetAwardLabel/n1_eg2t	获得武功(全)	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-3	获得内功	내공 획득	Cheat_fui	GetAwardLabel/n1_eg2t	获得武功(全)	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-4	获得绝轻	절기·경공 획득	Cheat_fui	GetAwardLabel/n1_eg2t	获得队友武功(全)	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-4	獲得隊友武功(全)	동료 무공 획득(전체)	Cheat_fui	GetAwardLabel/n1_eg2t	获得队友武功(全)	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-4	获得绝轻	절기·경공 획득	Cheat_fui	GetAwardLabel/n1_eg2t	获得队友武功(全)	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-5	获得其他武功	기타 무공 획득	Cheat_fui	GetAwardLabel/n1_eg2t	获得经验	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-5	獲得經驗	경험치 획득	Cheat_fui	GetAwardLabel/n1_eg2t	获得经验	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-5	获得其他武功	기타 무공 획득	Cheat_fui	GetAwardLabel/n1_eg2t	获得经验	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-6	获得经验	경험치 획득	Cheat_fui	GetAwardLabel/n1_eg2t	获得蛊虫	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-6	獲得蠱蟲	고독충 획득	Cheat_fui	GetAwardLabel/n1_eg2t	获得蛊虫	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-6	获得经验	경험치 획득	Cheat_fui	GetAwardLabel/n1_eg2t	获得蛊虫	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-7	获得蛊虫	고독충 획득	Cheat_fui	GetAwardLabel/n1_eg2t	获得虫罐	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-7	獲得蟲罐	고충 항아리 획득	Cheat_fui	GetAwardLabel/n1_eg2t	获得虫罐	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-7	获得蛊虫	고독충 획득	Cheat_fui	GetAwardLabel/n1_eg2t	获得虫罐	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-8	获得虫罐	고충 항아리 획득	Cheat_fui	GetAwardLabel/n1_eg2t	增加武学经验值	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-8	增加武學經驗值	무학 경험치 증가	Cheat_fui	GetAwardLabel/n1_eg2t	增加武学经验值	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-8	获得虫罐	고충 항아리 획득	Cheat_fui	GetAwardLabel/n1_eg2t	增加武学经验值	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n1_eg2t-9	增加武学经验值	무학 경험치 증가	Cheat_fui	GetAwardLabel/n1_eg2t	跳转地图	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n1_eg2t-9	跳轉地圖	지도 이동	Cheat_fui	GetAwardLabel/n1_eg2t	跳转地图	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n1_eg2t-9	增加武学经验值	무학 경험치 증가	Cheat_fui	GetAwardLabel/n1_eg2t	跳转地图	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n3_eg2t-prompt	输入id或名字	id 또는 이름 입력	Cheat_fui	GetAwardLabel/n3_eg2t	输入id或名字	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n3_eg2t-prompt	輸入id或名字	id 또는 이름 입력	Cheat_fui	GetAwardLabel/n3_eg2t	输入id或名字	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n3_eg2t-prompt	输入id或名字	id 또는 이름 입력	Cheat_fui	GetAwardLabel/n3_eg2t	输入id或名字	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n4_eg2t-prompt	输入数量或等级	수량 또는 레벨 입력	Cheat_fui	GetAwardLabel/n4_eg2t	输入数量或等级	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n4_eg2t-prompt	輸入數量或等級	수량 또는 레벨 입력	Cheat_fui	GetAwardLabel/n4_eg2t	输入数量或等级	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n4_eg2t-prompt	输入数量或等级	수량 또는 레벨 입력	Cheat_fui	GetAwardLabel/n4_eg2t	输入数量或等级	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t3-n5_vbln	执行	실행	Cheat_fui	GetAwardLabel/n5_vbln	执行	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t3-n5_vbln	執行	실행	Cheat_fui	GetAwardLabel/n5_vbln	执行	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t3-n5_vbln	执行	실행	Cheat_fui	GetAwardLabel/n5_vbln	执行	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t4-n2_eg2t	内容	내용	Cheat_fui	ComboBox1_item/n2_eg2t	内容	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t4-n2_eg2t	內容	내용	Cheat_fui	ComboBox1_item/n2_eg2t	内容	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t4-n2_eg2t	内容	내용	Cheat_fui	ComboBox1_item/n2_eg2t	内容	1
+xml:languageCH	resources.assets	254	dbfd7hw3eg2t6-n3_eg2t	内容	내용	Cheat_fui	ComboBox1/n3_eg2t	内容	1
+xml:languageCHT	resources.assets	242	dbfd7hw3eg2t6-n3_eg2t	內容	내용	Cheat_fui	ComboBox1/n3_eg2t	内容	1
+xml:languageEN	resources.assets	264	dbfd7hw3eg2t6-n3_eg2t	内容	내용	Cheat_fui	ComboBox1/n3_eg2t	内容	1
+xml:languageCH	resources.assets	254	dbfd7hw3mzli2-n1_mzli	显示	표시	Cheat_fui	BtnPanel/n1_mzli	显示	1
+xml:languageCHT	resources.assets	242	dbfd7hw3mzli2-n1_mzli	顯示	표시	Cheat_fui	BtnPanel/n1_mzli	显示	1
+xml:languageEN	resources.assets	264	dbfd7hw3mzli2-n1_mzli	显示	표시	Cheat_fui	BtnPanel/n1_mzli	显示	1
+xml:languageCH	resources.assets	254	dbfd7hw3p9tj1-n13_lc8m	查看逻辑	로직 보기	Cheat_fui	Panel/n13_lc8m	查看逻辑	1
+xml:languageCHT	resources.assets	242	dbfd7hw3p9tj1-n13_lc8m	查看邏輯	로직 보기	Cheat_fui	Panel/n13_lc8m	查看逻辑	1
+xml:languageEN	resources.assets	264	dbfd7hw3p9tj1-n13_lc8m	查看逻辑	로직 보기	Cheat_fui	Panel/n13_lc8m	查看逻辑	1
+xml:languageCH	resources.assets	254	dbfd7hw3p9tj1-n14_brbl	生活技能材料包	생활 기술 재료 꾸러미	Cheat_fui	Panel/n14_brbl	生活技能材料包	1
+xml:languageCHT	resources.assets	242	dbfd7hw3p9tj1-n14_brbl	生活技能材料包	생활 기술 재료 꾸러미	Cheat_fui	Panel/n14_brbl	生活技能材料包	1
+xml:languageEN	resources.assets	264	dbfd7hw3p9tj1-n14_brbl	生活技能材料包	생활 기술 재료 꾸러미	Cheat_fui	Panel/n14_brbl	生活技能材料包	1
+xml:languageCH	resources.assets	254	dbfd7hw3p9tj1-n1_p9tj	aTextInput和中文RequestFocus();	aTextInput 및 중국어 RequestFocus();	Cheat_fui	Panel/n1_p9tj	aTextInput和中文RequestFocus();	1
+xml:languageCHT	resources.assets	242	dbfd7hw3p9tj1-n1_p9tj	aTextInput和中文RequestFocus();	aTextInput 및 중국어 RequestFocus();	Cheat_fui	Panel/n1_p9tj	aTextInput和中文RequestFocus();	1
+xml:languageEN	resources.assets	264	dbfd7hw3p9tj1-n1_p9tj	aTextInput和中文RequestFocus();	aTextInput 및 중국어 RequestFocus();	Cheat_fui	Panel/n1_p9tj	aTextInput和中文RequestFocus();	1
+xml:languageCH	resources.assets	254	dbfd7hw3p9tj1-n3_p9tj	执行	실행	Cheat_fui	Panel/n3_p9tj	执行	1
+xml:languageCHT	resources.assets	242	dbfd7hw3p9tj1-n3_p9tj	執行	실행	Cheat_fui	Panel/n3_p9tj	执行	1
+xml:languageEN	resources.assets	264	dbfd7hw3p9tj1-n3_p9tj	执行	실행	Cheat_fui	Panel/n3_p9tj	执行	1
+xml:languageCH	resources.assets	254	dbfd7hw3p9tj1-n5_9una	[color=#ff0000]{t1=名字}[/color]显示	[color=#ff0000]{t1=이름}[/color] 표시	Cheat_fui	Panel/n5_9una	[color=#ff0000]{t1=名字}[/color]显示	1
+xml:languageCHT	resources.assets	242	dbfd7hw3p9tj1-n5_9una	[color=#ff0000]{t1=名字}[/color]顯示	[color=#ff0000]{t1=이름}[/color] 표시	Cheat_fui	Panel/n5_9una	[color=#ff0000]{t1=名字}[/color]显示	1
+xml:languageEN	resources.assets	264	dbfd7hw3p9tj1-n5_9una	[color=#ff0000]{t1=名字}[/color]显示	[color=#ff0000]{t1=이름}[/color] 표시	Cheat_fui	Panel/n5_9una	[color=#ff0000]{t1=名字}[/color]显示	1
+xml:languageCHT	resources.assets	242	ej741r14hqv7g2x-n37_hqv7	體魄：{t0=00}	체백:{t0=00}	Common_fui	DetailChongBase/n37_hqv7	체력:{t0=00}	1
+xml:languageCH	resources.assets	254	ej741r14mxtqg3a-n5_pnme	없음	무	Common_fui	ItemBeetle/n5_pnme	없음	1
+xml:languageCHT	resources.assets	242	ej741r14mxtqg3a-n5_pnme	없음	무	Common_fui	ItemBeetle/n5_pnme	없음	1
+xml:languageEN	resources.assets	264	ej741r14mxtqg3a-n5_pnme	없음	무	Common_fui	ItemBeetle/n5_pnme	없음	1
+xml:languageEN	resources.assets	264	ecwq60wfq6lw3-n5_q6lw	战斗	전투	ItemBag_fui	MainPanel/n5_q6lw	소모품	1
+xml:languageEN	resources.assets	264	t5xoh1wyx18yr-n0_x18y	{t1=任务}\n[size=16]{t2=任务任务}[/size]	{t1=임무}\n[size=16]{t2=임무 임무}[/size]	MainBottom_fui	MissionItem/n0_x18y	  {t1=임무}\n[size=20]  {t2=임무 임무}[/size]	1
+xml:languageCHT	resources.assets	242	utv61o0gki7018-n35_kqw9	重	중	SaveData_fui	ListItem2/n35_kqw9	덮기	1
+xml:languageEN	resources.assets	264	utv61o0gki7018-n35_kqw9	重	중	SaveData_fui	ListItem2/n35_kqw9	덮기	1
+xml:languageEN	resources.assets	264	uxjz93cwti0ohg3p-n2_ti0o	   上阵/下阵队友，    显示解释	   동료 편성/해제,    설명 표시	StateBag_fui	KeyTip/n2_ti0o	   동료 편성/해제,    설명 표시/숨기기	1
+xml:languageCHT	resources.assets	242	erhtwtcpmxt22-n12_crjh	鑲嵌{t0=靈氣珠}\n(鑲嵌后若想更換，只能銷毀)	{t0=영기주} 장착\n(교체 시 기존 영기주는 파기됩니다)	Weapon_fui	WeaponCom/n12_crjh	{t0=영기주} 장착\n(교체하려면 기존 영기주를 파괴해야 함)	1
+xml:languageEN	resources.assets	264	erhtwtcpmxt22-n12_crjh	镶嵌{t0=灵气珠}\n（镶嵌后无法替换和拿下）	{t0=영기주} 장착\n(장착 후 교체하거나 분리할 수 없음)	Weapon_fui	WeaponCom/n12_crjh	{t0=영기주} 장착\n(교체하려면 기존 영기주를 파괴해야 함)	1
+xml:languageCHT	resources.assets	242	erhtwtcpmxt22-n12_crjh-texts_0	鑲嵌{t0=靈氣珠}\n(鑲嵌后若想更換，只能銷毀)	{t0=영기주} 장착\n(교체 시 기존 영기주는 파기됩니다)	Weapon_fui	WeaponCom/n12_crjh	{t0=영기주} 장착\n(교체하려면 기존 영기주를 파괴해야 함)	1
+xml:languageEN	resources.assets	264	erhtwtcpmxt22-n12_crjh-texts_0	镶嵌{t0=灵气珠}\n（镶嵌后替换只能销毁原来的灵气珠）	{t0=영기주} 장착\n(교체 시 기존 영기주는 파기됩니다)	Weapon_fui	WeaponCom/n12_crjh	{t0=영기주} 장착\n(교체하려면 기존 영기주를 파괴해야 함)	1
+xml:languageCHT	resources.assets	242	erhtwtcpmxt22-n12_crjh-texts_1	銷毀{t0=靈氣珠}	{t0=영기주} 파기	Weapon_fui	WeaponCom/n12_crjh	{t0=영기주} 파괴	1
+xml:languageEN	resources.assets	264	erhtwtcpmxt22-n12_crjh-texts_1	销毁灵气珠	영기주 파기	Weapon_fui	WeaponCom/n12_crjh	{t0=영기주} 파괴	1
+xml:languageCHT	resources.assets	242	erhtwtcpmxt22-n12_crjh-texts_def	鑲嵌{t0=靈氣珠}\n（鑲嵌后拿下只能銷毀道具）	{t0=영기주} 장착\n(분리하려면 아이템이 파기됩니다)	Weapon_fui	WeaponCom/n12_crjh	{t0=영기주} 장착\n(분리하려면 아이템을 파괴해야 함)	1
+xml:languageCHT	resources.assets	242	i3qp7bhwi6367-n1_i636	旋轉選擇界面，松開	화면을 돌려 선택, 손을 떼면 적용	Wheel_fui	JoyTip/n1_i636	돌려 화면 선택, 놓으면	1

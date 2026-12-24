@@ -1,0 +1,51 @@
+# r3 적용 행 모음 (기저: r2 배포본 자산, source는 그 자산의 현재 값)
+# 자료 display-leaks-v1.16-20261128.tsv 의 r3 변경분만 적었다(값이 같은 행은 뺐다): 48행
+kind	asset	path_id	key	source	korean
+xml:languageEN	resources.assets	264	ecwq60wfq6lw3-n5_q6lw	전투	소모품
+xml:languageEN	resources.assets	264	t5xoh1wyx18yr-n0_x18y	{t1=임무}\n[size=16]{t2=임무 임무}[/size]	  {t1=임무}\n[size=20]  {t2=임무 임무}[/size]
+xml:languageEN	resources.assets	264	uxjz93cwti0ohg3p-n2_ti0o	   동료 편성/해제,    설명 표시	   동료 편성/해제,    설명 표시/숨기기
+xml:languageEN	resources.assets	264	erhtwtcpmxt22-n12_crjh	{t0=영기주} 장착\n(장착 후 교체하거나 분리할 수 없음)	{t0=영기주} 장착\n(교체하려면 기존 영기주를 파괴해야 함)
+xml:languageEN	resources.assets	264	erhtwtcpmxt22-n12_crjh-texts_0	{t0=영기주} 장착\n(교체 시 기존 영기주는 파기됩니다)	{t0=영기주} 장착\n(교체하려면 기존 영기주를 파괴해야 함)
+xml:languageCHT	resources.assets	242	m65pegovjdy41-n8_eizl-texts_1	고충 사육 중	고독충 사육 중
+xml:languageCHT	resources.assets	242	erhtwtcpmxt22-n12_crjh	{t0=영기주} 장착\n(교체 시 기존 영기주는 파기됩니다)	{t0=영기주} 장착\n(교체하려면 기존 영기주를 파괴해야 함)
+xml:languageCHT	resources.assets	242	erhtwtcpmxt22-n12_crjh-texts_0	{t0=영기주} 장착\n(교체 시 기존 영기주는 파기됩니다)	{t0=영기주} 장착\n(교체하려면 기존 영기주를 파괴해야 함)
+xml:languageCHT	resources.assets	242	erhtwtcpmxt22-n12_crjh-texts_1	{t0=영기주} 파기	{t0=영기주} 파괴
+xml:languageCHT	resources.assets	242	erhtwtcpmxt22-n12_crjh-texts_def	{t0=영기주} 장착\n(분리하려면 아이템이 파기됩니다)	{t0=영기주} 장착\n(분리하려면 아이템을 파괴해야 함)
+xml:languageCHT	resources.assets	242	i3qp7bhwi6367-n1_i636	화면을 돌려 선택, 손을 떼면 적용	돌려 화면 선택, 놓으면
+xml:languageEN	resources.assets	264	ej741r14mxtqg3a-n5_pnme	없음	무
+xml:languageCH	resources.assets	254	ej741r14mxtqg3a-n5_pnme	없음	무
+xml:languageCHT	resources.assets	242	ej741r14mxtqg3a-n5_pnme	없음	무
+xml:languageEN	resources.assets	264	utv61o0gnxw3k-n33_p9tj	덮기	삭제
+xml:languageCH	resources.assets	254	utv61o0gnxw3k-n33_p9tj	덮기	삭제
+xml:languageCHT	resources.assets	242	utv61o0gnxw3k-n33_p9tj	덮기	삭제
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t	自定义	사용자 지정
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-0	自定义	사용자 지정
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-1	获得道具	아이템 획득
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-10	添加队友	동료 추가
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-11	修改六围点数	6대 능력치 포인트 수정
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-12	修改武学等级	무학 레벨 수정
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-13	修改生活技能经验	생활 기술 경험치 수정
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-14	快速测试对话	대화 빠른 테스트
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-2	获得武器	무기 획득
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-3	获得武功(全)	무공 획득(전체)
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-4	获得队友武功(全)	동료 무공 획득(전체)
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-5	获得经验	경험치 획득
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-6	获得蛊虫	고독충 획득
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-7	获得虫罐	고충 항아리 획득
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-8	增加武学经验值	무학 경험치 증가
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n1_eg2t-9	跳转地图	지도 이동
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n3_eg2t-prompt	输入id或名字	id 또는 이름 입력
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n4_eg2t-prompt	输入数量或等级	수량 또는 레벨 입력
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t3-n5_vbln	执行	실행
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t4-n2_eg2t	内容	내용
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3eg2t6-n3_eg2t	内容	내용
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3mzli2-n1_mzli	显示	표시
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3p9tj1-n13_lc8m	查看逻辑	로직 보기
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3p9tj1-n14_brbl	生活技能材料包	생활 기술 재료 꾸러미
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3p9tj1-n3_p9tj	执行	실행
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3p9tj1-n5_9una	[color=#ff0000]{t1=名字}[/color]显示	[color=#ff0000]{t1=이름}[/color] 표시
+pkg:Common_fui	resources.assets	265	ej741r14mxtqg3a-n5_pnme	없음	무
+pkg:Cheat_fui	resources.assets	253	dbfd7hw3p9tj1-n1_p9tj	aTextInput和中文RequestFocus();	aTextInput 및 중국어 RequestFocus();
+xml:languageCH	resources.assets	254	ej741r14hqv7g2x-n37_hqv7	체력:{t0=00}	체백:{t0=00}
+xml:languageEN	resources.assets	264	ej741r14hqv7g2x-n37_hqv7	체력:{t0=00}	체백:{t0=00}
+pkg:Common_fui	resources.assets	265	ej741r14hqv7g2x-n37_hqv7	체력:{t0=00}	체백:{t0=00}
